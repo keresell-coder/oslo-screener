@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "a4796ec2c2494e05b4351ac02811a619",
-  "generated_at": "2026-12-03T18:09:23Z",
-  "evaluated_at": "2026-12-03T18:09:23.055021+00:00",
+  "snapshot_id": "87f8fe7bf11144f597c6aa26f90d29db",
+  "generated_at": "2026-12-04T14:43:45Z",
+  "evaluated_at": "2026-12-04T14:43:45.082623+00:00",
   "market_data_as_of": "2026-12-03",
   "expected_session": "2026-12-03",
   "valid_until": "2026-12-04T16:45:00+01:00",
@@ -13,13 +13,13 @@
   "coverage": {
     "universe_count": 199,
     "received_count": 199,
-    "current": 193,
-    "stale": 6,
+    "current": 198,
+    "stale": 1,
     "missing": 0,
     "invalid": 0,
-    "current_ratio": 0.9698492462311558,
+    "current_ratio": 0.9949748743718593,
     "min_current_ratio": 0.005025125628140704,
-    "actionable_count": 193
+    "actionable_count": 198
   },
   "eligible_tickers": [
     "ELABS.OL",
@@ -37,6 +37,7 @@
     "DOFG.OL",
     "ENSU.OL",
     "VOIM.OL",
+    "TRSB.OL",
     "VOW.OL",
     "NOM.OL",
     "TOM.OL",
@@ -70,9 +71,11 @@
     "AQUA.OL",
     "COSH.OL",
     "EQVA.OL",
+    "PYRUM.OL",
     "OTOVO.OL",
     "SPOG.OL",
     "CAVEN.OL",
+    "BIEN.OL",
     "TECH.OL",
     "SWON.OL",
     "BAKKA.OL",
@@ -80,6 +83,7 @@
     "HERMA.OL",
     "CAPSL.OL",
     "LIFE.OL",
+    "HYPRO.OL",
     "IOX.OL",
     "SALME.OL",
     "GSF.OL",
@@ -129,6 +133,7 @@
     "SB1NO.OL",
     "OET.OL",
     "SKUE.OL",
+    "HSPG.OL",
     "VEND.OL",
     "YAR.OL",
     "NYKD.OL",
@@ -218,69 +223,38 @@
   ],
   "excluded": [
     {
-      "ticker": "BIEN.OL",
-      "market_data_as_of": "2026-12-02",
-      "data_status": "stale",
-      "reason": "missing_expected_completed_session"
-    },
-    {
       "ticker": "CADLR.OL",
       "market_data_as_of": "2026-11-05",
-      "data_status": "stale",
-      "reason": "missing_expected_completed_session"
-    },
-    {
-      "ticker": "HSPG.OL",
-      "market_data_as_of": "2026-12-02",
-      "data_status": "stale",
-      "reason": "missing_expected_completed_session"
-    },
-    {
-      "ticker": "HYPRO.OL",
-      "market_data_as_of": "2026-12-02",
-      "data_status": "stale",
-      "reason": "missing_expected_completed_session"
-    },
-    {
-      "ticker": "PYRUM.OL",
-      "market_data_as_of": "2026-12-02",
-      "data_status": "stale",
-      "reason": "missing_expected_completed_session"
-    },
-    {
-      "ticker": "TRSB.OL",
-      "market_data_as_of": "2026-12-02",
       "data_status": "stale",
       "reason": "missing_expected_completed_session"
     }
   ],
   "observation_dates": {
-    "2026-12-03": 193,
-    "2026-12-02": 5,
+    "2026-12-03": 198,
     "2026-11-05": 1
   },
   "calendar_verified_through": 2026,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
   "artifacts": {
-    "latest.csv": "8d1750a284dd8ffee25e57dd686db1803137d91adf691bc9cc5815c38a8fb0b7",
-    "report_2026-12-03T180923Z.csv": "cabfa1c21f52daf92b866cda10d3e7c5a548bdad62727bbf6dbe495f0053faf8",
-    "buy.csv": "dcfb8d43689a4192645e069b71d53b0724dac9feac87443b9bba60ac60ba111e",
-    "sell.csv": "f490413961a96143a9f08af32cbd3b8421d482701da5179db240bad07688d564",
-    "watch_buy.csv": "1b1787140005d5d2832d7b5f3f045aaaa3aabf963deee322f13884d7d7d57e22",
-    "watch_sell.csv": "2178895205b38a196101fb2054f04eadb109bb17651a5caf4bf1ac860fe26f76",
-    "signals_only.csv": "618486893fd9c422793b0d5f71191e81c472ff56ecadb3b406171a47b9088588",
-    "summaries/daily_2026-12-03.md": "81a0d7f86bd32a5ffb012dd5aaa1d90adb4eb39a6382b252c93e1b70c676f137",
-    "summaries/latest.md": "81a0d7f86bd32a5ffb012dd5aaa1d90adb4eb39a6382b252c93e1b70c676f137",
-    "index.html": "3a45410ce61258f3e00c633881abc152a06328b28346601b044975ef3850bcdd",
+    "latest.csv": "cc4e69f6019f3896110aa16671c01c265af9f0ee49f9a89a88a865739ad567ce",
+    "report_2026-12-04T144345Z.csv": "40d46fc9a15520afebb0b96ef270727ee734a7e4da3336a1637b64b66a0b2b7e",
+    "buy.csv": "d08a1145bafe021ad0321f8ed7288a49b34bf96a969ed2c32f1c57458fb18782",
+    "sell.csv": "fa22f558a5afe27df374b9cde4ae521f4d4567064e280dd74d7eb9aa0cf41f6e",
+    "watch_buy.csv": "eb1cc35a8d064811aec8de757f0065317b4e0d7634c7f14cf18f9b3bd4417bf1",
+    "watch_sell.csv": "08fed2cb1021a160c758c11a6cc5f32242719fb29f4b5f0be934d036b4655b6c",
+    "signals_only.csv": "c86e4a0050b32ddb066a31eae0ebc654dae23ad58e715edb0b61bbd3c896d916",
+    "summaries/daily_2026-12-03.md": "2f16c683556b8582cc5142f9bee990b63a3a4bfffd2e2f198a3c5541860f7f13",
+    "summaries/latest.md": "2f16c683556b8582cc5142f9bee990b63a3a4bfffd2e2f198a3c5541860f7f13",
+    "index.html": "0e25f852da85f40443d2e2cfc9749a1167ccb1d110f1890a8af4cca6c0c994a9",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "signal_counts": {
     "BUY": 5,
     "SELL": 8,
-    "BUY-watch": 7,
+    "BUY-watch": 8,
     "SELL-watch": 23,
-    "NEUTRAL": 150,
-    "WITHHELD": 6
+    "NEUTRAL": 154,
+    "WITHHELD": 1
   },
   "source": "Yahoo Finance adjusted daily OHLC via yfinance"
 }

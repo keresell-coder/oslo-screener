@@ -2,20 +2,20 @@
 
 Research-only rebound setups. SELL denotes an existing-holder reduction/exit review, never a short instruction. Fixed stop distances and position percentages are legacy heuristics, not executable stops, recommended allocations or loss budgets. Separate KE activity/capacity evidence follows each list. Execution suitability remains unverified; no new liquidity cutoff is introduced.
 
-<!-- snapshot_id=a4796ec2c2494e05b4351ac02811a619 -->
+<!-- snapshot_id=87f8fe7bf11144f597c6aa26f90d29db -->
 
 **Forventet avsluttet handelssesjon:** 03.12.2026
 
-**Datastatus:** DEGRADED · 193/199 aktuelle rader
+**Datastatus:** DEGRADED · 198/199 aktuelle rader
 
-**Generert:** 2026-12-03T18:09:23Z · snapshot a4796ec2c2494e05b4351ac02811a619
+**Generert:** 2026-12-04T14:43:45Z · snapshot 87f8fe7bf11144f597c6aa26f90d29db
 
 
 **Samlet prosentkrav er midlertidig suspendert. Bare aksjer med aktuelle, gyldige data kan gi signaler.**
 
-**Utelatte aksjer:** 6. Full liste med årsaker står nedenfor.
+**Utelatte aksjer:** 1. Full liste med årsaker står nedenfor.
 
-**Telling:** BUY 5 | SELL 8 | BUY-watch 7 | SELL-watch 23
+**Telling:** BUY 5 | SELL 8 | BUY-watch 8 | SELL-watch 23
 
 
 ## Rebound setups — review (legacy BUY codes)
@@ -32,7 +32,7 @@ Research-only rebound setups. SELL denotes an existing-holder reduction/exit rev
 
 **ABG.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 2,424,305; NOK 100k / 500k orders = 4.12% / 20.62% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**GENO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 4,455,828; NOK 100k / 500k orders = 2.24% / 11.22% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**GENO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 4,626,268; NOK 100k / 500k orders = 2.16% / 10.81% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 **ELABS.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 723,385; NOK 100k / 500k orders = 13.82% / 69.12% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
@@ -88,6 +88,7 @@ KID.OL kvalifiserte via gatekeeper (RSI≥65 & ned-dag). MACD støtter (✅). AD
 | RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | HBC.OL | 0.98 | 33.86 | -3.99 | 0.00 ◻️ | -18.68 ❌ | 28 🟢 | RSI6 29 ⚪ · MFI 41 ⚪ |
 | RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | NOM.OL | 0.26 | 31.20 | -1.88 | -0.00 ◻️ | -59.37 ❌ | 10 ⚠️ | RSI6 15 ⚪ · MFI 16 ⚪ |
 | RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | TOM.OL | 81.80 | 32.64 | -0.72 | -0.69 ❌ | -11.00 ❌ | 35 🟢 | RSI6 32 ⚪ · MFI 23 ⚪ |
+| RSI <=35 met; Needs up-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | TRSB.OL | 101.00 | 28.70 | +0.00 | -0.40 ❌ | -6.35 ❌ | 17 ⚠️ | RSI6 19 ⚪ · MFI 31 ⚪ |
 | RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | VOIM.OL | 0.07 | 25.80 | -0.12 | 0.00 ◻️ | -64.25 ❌ | 28 🟢 | RSI6 14 ⚪ · MFI 17 ⚪ |
 | RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | VOW.OL | 2.05 | 30.12 | -1.39 | -0.02 ◻️ | -24.46 ❌ | 34 🟢 | RSI6 31 ⚪ · MFI 29 ⚪ |
 
@@ -100,6 +101,8 @@ KID.OL kvalifiserte via gatekeeper (RSI≥65 & ned-dag). MACD støtter (✅). AD
 **NOM.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,360,966; NOK 100k / 500k orders = 7.35% / 36.74% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 **TOM.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 68,842,406; NOK 100k / 500k orders = 0.15% / 0.73% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+
+**TRSB.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 31/60 zero-volume sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 3,642; NOK 100k / 500k orders = 2745.37% / 13726.84% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 **VOIM.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 53,841; NOK 100k / 500k orders = 185.73% / 928.66% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
@@ -172,7 +175,7 @@ KID.OL kvalifiserte via gatekeeper (RSI≥65 & ned-dag). MACD støtter (✅). AD
 
 **SNTIA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 13,866,333; NOK 100k / 500k orders = 0.72% / 3.61% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**SOMA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 4,202,766; NOK 100k / 500k orders = 2.38% / 11.90% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**SOMA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 4,204,743; NOK 100k / 500k orders = 2.38% / 11.89% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 **STECH.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-11 to 2026-12-03, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 879,971; NOK 100k / 500k orders = 11.36% / 56.82% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
@@ -187,12 +190,7 @@ Disse aksjene er ikke med i signallistene. Manglende data betyr ikke at en aksje
 
 | Aksje | Datastatus | Observasjonsdato | Årsak |
 |---|---|---|---|
-| BIEN.OL | stale | 2026-12-02 | missing_expected_completed_session |
 | CADLR.OL | stale | 2026-11-05 | missing_expected_completed_session |
-| HSPG.OL | stale | 2026-12-02 | missing_expected_completed_session |
-| HYPRO.OL | stale | 2026-12-02 | missing_expected_completed_session |
-| PYRUM.OL | stale | 2026-12-02 | missing_expected_completed_session |
-| TRSB.OL | stale | 2026-12-02 | missing_expected_completed_session |
 
 
 ---
