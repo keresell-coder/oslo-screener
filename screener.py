@@ -22,7 +22,7 @@ from yahoo_history import YahooHistoryFetcher
 from euronext_daily import EuronextDailySource
 
 VALID_TICKERS_FILE = os.getenv("SCREENER_TICKERS_FILE", os.getenv("VALID_TICKERS_FILE", "tickers.txt"))
-YF_PAUSE = float(os.getenv("YF_PAUSE", "0.60"))
+YF_PAUSE = float(os.getenv("YF_PAUSE", "1.00"))
 _history_fetcher = None
 
 # ---------- Konfig ----------
@@ -85,7 +85,7 @@ def fetch_ohlc_single(ticker: str, tries: int = 3) -> pd.DataFrame | None:
 
 
 def fetch_jobs(tickers):
-    """Overlap slow responses while preserving input order and row failures."""
+    """Queue work in universe order; the fetcher serializes Yahoo requests."""
     pool = ThreadPoolExecutor(max_workers=4)
     try:
         jobs = [pool.submit(fetch_ohlc_single, ticker) for ticker in tickers]
@@ -95,10 +95,9 @@ def fetch_jobs(tickers):
 
 def fetch_quote_currency(ticker):
     """Currency metadata is required before comparing NOK orders to turnover."""
-    try:
-        return yf.Ticker(ticker).fast_info['currency']
-    except Exception:
-        return None
+    fetcher = _history_fetcher or YahooHistoryFetcher(
+        last_ose_trading_day(datetime.now(timezone.utc)), pause=YF_PAUSE)
+    return fetcher.fetch_currency(ticker)
 
 
 def adx_band_with_cfg(adx_val: float, cfg: dict):
@@ -240,6 +239,10 @@ def run():
             "universe_count": len(tickers),
             "requests": _history_fetcher.requests,
             "rate_limited": _history_fetcher.rate_limited,
+            "rate_limit_exhausted": _history_fetcher.rate_limit_exhausted,
+            "rate_limit_events": _history_fetcher.rate_limit_events,
+            "cooldown_seconds": _history_fetcher.cooldown_seconds,
+            "metadata_requests": _history_fetcher.metadata_requests,
             "tickers": _history_fetcher.diagnostics,
         }, indent=2) + "\n", encoding="utf-8")
 

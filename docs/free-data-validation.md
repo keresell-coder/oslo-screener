@@ -3,6 +3,16 @@
 The code and report-builder fixes are tested. A reliable, unattended free-data
 replacement is **not yet accepted for production**.
 
+## Rate-limit resilience — 6 December 2026
+
+Yahoo history and currency calls share serialized pacing and at most two
+run-wide recovery cooldowns. Persistent limits still exclude unavailable stocks;
+all price, history, session, dividend and indicator checks remain unchanged.
+A validated same-session report can be retained only for rate-limit-only
+coverage loss, with unchanged inputs and observations. See
+[the retry and publication rules](yahoo-rate-limits.md). This is operational
+recovery, not independent source acceptance or a guarantee of daily availability.
+
 ## Dividend consistency guard — 20 November 2026
 
 A private cross-check found that Yahoo's EQNR.OL cash-dividend amount and
@@ -110,7 +120,7 @@ volume series. The audit deliberately calls its quantity `lit_volume`.
    three-session acceptance rule above, then review the branch. Incomplete Yahoo
    histories remain excluded; a successful partial report is not full coverage.
 
-The branch adds paced retries, bounded parallel downloads, three overnight
+The branch adds paced retries, serialized Yahoo calls, three overnight
 attempts, complete-universe mapping, retained diagnostics and the original
 sorted-CSV/health ordering fix. It applies the owner's temporary per-stock policy
 without weakening individual checks, fabricating observations or enabling the

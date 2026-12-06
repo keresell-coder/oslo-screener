@@ -32,7 +32,8 @@ def test_workflow_passes_validated_snapshot_to_dashboard(tmp_path, status):
     assert producer['outputs']['data_status'] == '${{ steps.health.outputs.status }}'
     assert producer['timeout-minutes'] == 90
     assert deploy['needs'] == 'run'
-    assert deploy['if'] == "github.ref == 'refs/heads/main'"
+    assert deploy['if'] == "github.ref == 'refs/heads/main' && needs.run.outputs.publish == 'true'"
+    assert producer['outputs']['publish'] == '${{ steps.publication.outputs.publish }}'
     refresh_step = next(step for step in deploy['steps']
                         if 'scripts/refresh_dashboard.py' in step.get('run', ''))
     assert refresh_step['env']['PRODUCER_SNAPSHOT_ID'] == '${{ needs.run.outputs.snapshot_id }}'

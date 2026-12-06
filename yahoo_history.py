@@ -8,6 +8,7 @@ backup must reconcile to that price basis. Never use intraday reconstruction.
 from __future__ import annotations
 
 import datetime as dt
+import random
 import threading
 import time
 
@@ -68,8 +69,9 @@ def validate_dividend_adjustments(frame: pd.DataFrame, events: pd.DataFrame):
 
 
 class YahooHistoryFetcher:
-    def __init__(self, expected_session: dt.date, pause=0.6, tries=3,
-                 max_session_retries=8, ticker_factory=None, sleep=None, daily_fallback=None, mfi_length=14):
+    def __init__(self, expected_session: dt.date, pause=1.0, tries=3,
+                 max_session_retries=8, ticker_factory=None, sleep=None, daily_fallback=None, mfi_length=14,
+                 rate_limit_cooldowns=(300, 600), jitter=None):
         self.expected = expected_session
         self.pause = max(0.0, float(pause))
         self.tries = max(1, tries)
@@ -77,33 +79,68 @@ class YahooHistoryFetcher:
         self.ticker_factory = ticker_factory or yf.Ticker
         self.sleep = sleep or time.sleep
         self.rate_limited = False
+        self.rate_limit_exhausted = False
+        self.rate_limit_events = 0
+        self.cooldown_seconds = []
+        self._cooldowns = tuple(rate_limit_cooldowns)
+        if not all(np.isfinite(delay) and delay >= 0 for delay in self._cooldowns):
+            raise ValueError('rate-limit cooldowns must be finite and nonnegative')
+        self._jitter = jitter or (lambda: random.uniform(0, 30))
+        self._active_pause = self.pause
         self.requests = 0
+        self.metadata_requests = 0
         self.diagnostics = []
-        self._request_lock = threading.Lock()
+        self._request_lock = threading.RLock()
         self.daily_fallback = daily_fallback
         self.mfi_observations = max(2, int(mfi_length) + 1)
 
     def _pace_request(self):
         with self._request_lock:
-            if self.rate_limited:
+            if self.rate_limit_exhausted:
                 raise HistoryUnavailable("yahoo_rate_limited: waiting for next scheduled attempt")
-            self.sleep(self.pause)
+            self.sleep(self._active_pause)
             self.requests += 1
 
+    def _yahoo_call(self, operation, *, metadata=False):
+        # Serialize Yahoo calls, including metadata. One caller owns any
+        # cooldown and recovery probe; other workers cannot create a retry herd.
+        # The cooldown budget belongs to the whole run, not to each ticker.
+        with self._request_lock:
+            while True:
+                self._pace_request()
+                if metadata:
+                    self.metadata_requests += 1
+                try:
+                    return operation()
+                except YFRateLimitError as error:
+                    self.rate_limited = True
+                    self.rate_limit_events += 1
+                    self._active_pause = max(self.pause, 2.0)
+                    if len(self.cooldown_seconds) >= len(self._cooldowns):
+                        self.rate_limit_exhausted = True
+                        print('Yahoo cooldown budget exhausted; waiting for the next scheduled run.', flush=True)
+                        raise HistoryUnavailable('yahoo_rate_limited: waiting for next scheduled attempt') from error
+                    delay = self._cooldowns[len(self.cooldown_seconds)] + max(0.0, min(30.0, self._jitter()))
+                    self.cooldown_seconds.append(delay)
+                    print(f'Yahoo rate limited; pausing all Yahoo calls for {delay:.1f}s before one recovery probe.', flush=True)
+                    self.sleep(delay)
+
+    def fetch_currency(self, symbol):
+        """Optional metadata shares the same pacing, cooldown and stop state."""
+        try:
+            return self._yahoo_call(lambda: self.ticker_factory(symbol).fast_info['currency'], metadata=True)
+        except Exception:
+            return None  # Unknown currency never becomes an assumed NOK quote.
+
     def _request(self, ticker, start, end):
-        if self.rate_limited:
-            raise HistoryUnavailable("yahoo_rate_limited: waiting for next scheduled attempt")
         last_error = "empty_response"
         for attempt in range(self.tries):
-            # One shared pacer for all workers, including targeted retries.
-            # Wait before starting so slow responses can overlap safely.
-            self._pace_request()
             try:
-                frame = ticker.history(
+                frame = self._yahoo_call(lambda: ticker.history(
                     start=start.isoformat(), end=end.isoformat(), interval="1d",
                     auto_adjust=False, repair=False, actions=True, keepna=True,
                     timeout=15, raise_errors=True,
-                )
+                ))
                 if frame is not None and not frame.empty:
                     frame = frame.copy()
                     index = pd.DatetimeIndex(frame.index)
@@ -114,11 +151,6 @@ class YahooHistoryFetcher:
                         raise HistoryUnavailable("duplicate_price_dates")
                     return frame.loc[(frame.index.date >= start) &
                                      (frame.index.date < end)].sort_index()
-            except YFRateLimitError as error:
-                # Do not turn a provider-wide limit into hundreds of retries.
-                with self._request_lock:
-                    self.rate_limited = True
-                raise HistoryUnavailable("yahoo_rate_limited: waiting for next scheduled attempt") from error
             except YFPricesMissingError as error:
                 raise HistoryUnavailable("no_completed_session_bars") from error
             except HistoryUnavailable:
@@ -225,7 +257,7 @@ class YahooHistoryFetcher:
                 try:
                     replacement = self._request(ticker, day.date(), day.date() + dt.timedelta(days=1))
                 except HistoryUnavailable:
-                    if self.rate_limited:
+                    if self.rate_limit_exhausted:
                         raise
                     continue
                 if day in replacement.index and valid_bars(replacement).loc[day]:

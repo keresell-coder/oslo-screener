@@ -33,7 +33,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Fetch full Oslo universe and build a reviewable report
         env:
-          YF_PAUSE: '0.60'
+          YF_PAUSE: '1.00'
         run: |
           python screener.py
           python scripts/build_report.py

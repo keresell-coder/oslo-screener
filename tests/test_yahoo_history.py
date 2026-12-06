@@ -1,5 +1,7 @@
 import datetime as dt
 import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
 
 import pandas as pd
 import pytest
@@ -76,15 +78,150 @@ def test_duplicate_dates_cannot_be_hidden_by_session_retry():
     assert len(calls) == 1
 
 
-def test_rate_limit_stops_further_tickers_until_next_run():
+def test_persistent_rate_limit_uses_one_global_budget_then_stops_all_tickers():
     def limited(_):
         raise YFRateLimitError()
-    reader, calls, _ = fetcher(limited)
+    reader, calls, sleeps = fetcher(limited, jitter=lambda: 0)
     for symbol in ['A.OL', 'B.OL']:
         with pytest.raises(HistoryUnavailable, match='yahoo_rate_limited'):
             reader.fetch(symbol)
-    assert len(calls) == 1
-    assert reader.rate_limited
+    assert len(calls) == 3
+    assert reader.rate_limited and reader.rate_limit_exhausted
+    assert reader.rate_limit_events == 3
+    assert reader.cooldown_seconds == [300, 600]
+    assert sum(sleeps) == 905  # initial 1s pace, two 2s paces, 15-minute cooldown budget
+
+
+def test_temporary_rate_limit_recovers_the_same_request_and_later_stocks():
+    attempts = 0
+    def reply(_):
+        nonlocal attempts
+        attempts += 1
+        if attempts == 1:
+            raise YFRateLimitError()
+        return history()
+    reader, calls, sleeps = fetcher(reply, jitter=lambda: 7)
+    assert len(reader.fetch('A.OL')) == len(reader.fetch('B.OL')) == 5
+    assert len(calls) == 3 and calls[0] == calls[1]
+    assert reader.cooldown_seconds == [307]
+    assert sleeps == [1, 307, 2, 2]
+    assert reader.rate_limited and not reader.rate_limit_exhausted
+
+
+def test_recovery_does_not_reset_the_run_wide_cooldown_budget():
+    attempts = 0
+    def reply(_):
+        nonlocal attempts
+        attempts += 1
+        if attempts in (2, 4):
+            return history()
+        raise YFRateLimitError()
+    reader, calls, _ = fetcher(reply, jitter=lambda: 0)
+    reader.fetch('A.OL')
+    reader.fetch('B.OL')
+    with pytest.raises(HistoryUnavailable, match='yahoo_rate_limited'):
+        reader.fetch('C.OL')
+    assert len(calls) == 5 and reader.cooldown_seconds == [300, 600]
+    with pytest.raises(HistoryUnavailable, match='yahoo_rate_limited'):
+        reader.fetch('D.OL')
+    assert len(calls) == 5
+
+
+def test_concurrent_workers_wait_for_one_cooldown_probe_without_request_burst():
+    entered, resume = threading.Event(), threading.Event()
+    guard = threading.Lock()
+    calls = active = peak = 0
+    def reply(_):
+        nonlocal calls, active, peak
+        with guard:
+            calls += 1
+            active += 1
+            peak = max(peak, active)
+            number = calls
+        try:
+            time.sleep(.01)
+            if number == 1:
+                raise YFRateLimitError()
+            return history()
+        finally:
+            with guard:
+                active -= 1
+    reader, _, _ = fetcher(reply, jitter=lambda: 0)
+    def sleep(delay):
+        if delay == 300:
+            entered.set()
+            assert resume.wait(3)
+    reader.sleep = sleep
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        jobs = [pool.submit(reader.fetch, symbol) for symbol in ['A', 'B', 'C', 'D']]
+        try:
+            assert entered.wait(3)
+            assert calls == 1
+        finally:
+            resume.set()
+        assert all(len(job.result(timeout=3)) == 5 for job in jobs)
+    assert calls == 5 and peak == 1 and reader.rate_limit_events == 1
+
+
+def test_metadata_obeys_shared_rate_limit_and_preserves_unknown_currency():
+    calls = []
+    class Client:
+        @property
+        def fast_info(self):
+            calls.append('currency')
+            raise YFRateLimitError()
+        def history(self, **kwargs):
+            calls.append('history')
+            return history()
+    reader = YahooHistoryFetcher(DAY, ticker_factory=lambda _: Client(), sleep=lambda _: None,
+                                 jitter=lambda: 0)
+    assert reader.fetch_currency('A.OL') is None
+    assert reader.metadata_requests == 3 and reader.rate_limit_exhausted
+    with pytest.raises(HistoryUnavailable, match='yahoo_rate_limited'):
+        reader.fetch('B.OL')
+    assert reader.fetch_currency('C.OL') is None
+    assert calls == ['currency'] * 3
+
+
+@pytest.mark.parametrize('bad_data,reason', [('price', 'incomplete_historical_ohlc'),
+                                          ('dividend', 'inconsistent_dividend_adjustment')])
+def test_recovered_rate_limit_does_not_relax_individual_checks(bad_data, reason):
+    broken = history() if bad_data == 'price' else dividend_history(.1)
+    if bad_data == 'price':
+        broken.Close = float('nan')
+    attempts = 0
+    def reply(_):
+        nonlocal attempts
+        attempts += 1
+        if attempts == 1:
+            raise YFRateLimitError()
+        return broken
+    reader, _, _ = fetcher(reply, jitter=lambda: 0)
+    with pytest.raises(HistoryUnavailable, match=reason):
+        reader.fetch('A.OL')
+    assert not reader.rate_limit_exhausted
+    assert reader.diagnostics[0]['status'] == 'unavailable'
+
+
+def test_recovered_limit_does_not_skip_other_exact_session_retries():
+    good = history()
+    broken = good.copy()
+    broken.loc[broken.index[-2:], 'Close'] = float('nan')
+    attempts = 0
+    def reply(params):
+        nonlocal attempts
+        attempts += 1
+        if attempts == 1:
+            raise YFRateLimitError()
+        if params['start'] == '2026-09-17':
+            raise TimeoutError('one unavailable session')
+        if params['start'] == '2026-09-18':
+            return good
+        return broken
+    reader, calls, _ = fetcher(reply, tries=1, jitter=lambda: 0)
+    with pytest.raises(HistoryUnavailable, match='incomplete_historical_ohlc:2026-09-17'):
+        reader.fetch('A.OL')
+    assert [c['start'] for c in calls[-2:]] == ['2026-09-17', '2026-09-18']
 
 
 def test_network_failures_have_bounded_backoff_and_can_recover():

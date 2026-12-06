@@ -132,10 +132,13 @@ def test_temporary_configuration_is_explicit_and_default_is_unchanged(tmp_path, 
         screener.load_config()
 
 
-def test_recovered_history_and_rejected_stocks_build_valid_partial_bundle(tmp_path, monkeypatch):
+@pytest.mark.parametrize('limited_first', [False, True])
+def test_recovered_history_and_rejected_stocks_build_valid_partial_bundle(tmp_path, monkeypatch, limited_first):
     """Exercise the recovery fetcher through the merged producer and report."""
     from liquidity import session_window
     from yahoo_history import YahooHistoryFetcher
+    from yfinance.exceptions import YFRateLimitError
+    requests = []
 
     class Frozen(dt.datetime):
         @classmethod
@@ -153,6 +156,9 @@ def test_recovered_history_and_rejected_stocks_build_valid_partial_bundle(tmp_pa
             self.symbol = symbol
 
         def history(self, **params):
+            requests.append(self.symbol)
+            if limited_first and len(requests) == 1:
+                raise YFRateLimitError()
             result = good.copy()
             if self.symbol == "RECOVERED.OL" and params["start"] < str(dates[0].date()):
                 result.loc[dates[-1], ["Close", "Adj Close"]] = float("nan")
@@ -164,7 +170,8 @@ def test_recovered_history_and_rejected_stocks_build_valid_partial_bundle(tmp_pa
                 result.loc[dates[-2], 'Dividends'] = 2.  # Deliberately missing adjustment.
             return result
 
-    reader = YahooHistoryFetcher(NOW.date(), ticker_factory=Client, pause=0)
+    reader = YahooHistoryFetcher(NOW.date(), ticker_factory=Client, pause=0,
+                                 sleep=lambda _: None, jitter=lambda: 0)
     monkeypatch.chdir(tmp_path)
     Path("config.yaml").write_text("coverage_policy: per_stock\n")
     monkeypatch.setattr(screener, "datetime", Frozen)
@@ -176,6 +183,7 @@ def test_recovered_history_and_rejected_stocks_build_valid_partial_bundle(tmp_pa
     health = screener.run()
     assert health["coverage_policy"] == "per_stock" and health["status"] == "degraded"
     assert health["eligible_tickers"] == ["RECOVERED.OL"]
+    assert reader.cooldown_seconds == ([300] if limited_first else [])
     rejected = {r["ticker"]: r["reason"] for r in health["excluded"]}
     assert "incomplete_historical_ohlc" in rejected["BAD.OL"]
     assert rejected["IPO.OL"] == "insufficient_indicator_warmup"
@@ -195,6 +203,42 @@ def test_recovered_history_and_rejected_stocks_build_valid_partial_bundle(tmp_pa
     for ticker, reason in rejected.items():
         assert ticker in Path("summaries/latest.md").read_text()
         assert reason in Path("index.html").read_text()
+
+
+def test_exhausted_rate_limit_builds_blocked_bundle_with_every_reason(tmp_path, monkeypatch):
+    from yahoo_history import YahooHistoryFetcher
+    from yfinance.exceptions import YFRateLimitError
+    class Frozen(dt.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return NOW.astimezone(tz) if tz else NOW
+    class Client:
+        def history(self, **kwargs):
+            raise YFRateLimitError()
+    reader = YahooHistoryFetcher(NOW.date(), ticker_factory=lambda _: Client(),
+                                 sleep=lambda _: None, jitter=lambda: 0)
+    monkeypatch.chdir(tmp_path)
+    Path('config.yaml').write_text('coverage_policy: per_stock\n')
+    monkeypatch.setattr(screener, 'datetime', Frozen)
+    monkeypatch.setattr(screener, '_history_fetcher', None)
+    monkeypatch.setattr(screener, 'YahooHistoryFetcher', lambda *a, **k: reader)
+    monkeypatch.setattr(screener, 'load_tickers', lambda: ['A.OL', 'B.OL', 'C.OL'])
+    health = screener.run()
+    assert health['status'] == 'blocked' and not health['actionable']
+    assert not health['eligible_tickers'] and len(health['excluded']) == 3
+    assert reader.requests == 3 and reader.rate_limit_exhausted
+    diagnostic = json.loads(Path('fetch_diagnostics.json').read_text())
+    assert diagnostic['cooldown_seconds'] == [300, 600]
+    assert diagnostic['rate_limit_events'] == 3 and diagnostic['rate_limit_exhausted']
+    assert all('yahoo_rate_limited' in r['reason'] for r in health['excluded'])
+    assert all(r['signal'] == 'WITHHELD' for r in read_csv('latest.csv')[0])
+    monkeypatch.setattr(build_report, 'validate_snapshot', lambda: validate_snapshot(now=NOW))
+    assert build_report.main() == 0
+    prepare_publication(now=NOW)
+    assert validate_publication(now=NOW)['status'] == 'blocked'
+    for item in health['excluded']:
+        assert item['ticker'] in Path('summaries/latest.md').read_text()
+        assert item['reason'] in Path('index.html').read_text()
 
 
 @pytest.mark.parametrize("policy,expected", [("per_stock", "degraded"), ("minimum", "degraded"), ("unknown", "blocked")])
