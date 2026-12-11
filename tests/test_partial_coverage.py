@@ -132,6 +132,115 @@ def test_temporary_configuration_is_explicit_and_default_is_unchanged(tmp_path, 
         screener.load_config()
 
 
+@pytest.mark.parametrize('limited_first', [False, True])
+def test_recovered_history_and_rejected_stocks_build_valid_partial_bundle(tmp_path, monkeypatch, limited_first):
+    """Exercise the recovery fetcher through the merged producer and report."""
+    from liquidity import session_window
+    from yahoo_history import YahooHistoryFetcher
+    from yfinance.exceptions import YFRateLimitError
+    requests = []
+
+    class Frozen(dt.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return NOW.astimezone(tz) if tz else NOW
+
+    dates = pd.to_datetime(session_window(NOW.date(), count=100))
+    prices = pd.Series([100 + i * .1 for i in range(len(dates))], index=dates)
+    good = pd.DataFrame(dict(Open=prices, High=prices + 1, Low=prices - 1,
+                             Close=prices, **{"Adj Close": prices / 2, "Stock Splits": 0.},
+                             Volume=1000, Dividends=0.))
+
+    class Client:
+        def __init__(self, symbol):
+            self.symbol = symbol
+
+        def history(self, **params):
+            requests.append(self.symbol)
+            if limited_first and len(requests) == 1:
+                raise YFRateLimitError()
+            result = good.copy()
+            if self.symbol == "RECOVERED.OL" and params["start"] < str(dates[0].date()):
+                result.loc[dates[-1], ["Close", "Adj Close"]] = float("nan")
+            elif self.symbol == "BAD.OL":
+                result.loc[dates[-4], "High"] = prices.iloc[-4] - 5
+            elif self.symbol == "IPO.OL":
+                result = result.tail(10)
+            elif self.symbol == "DIVIDEND.OL":
+                result.loc[dates[-2], 'Dividends'] = 2.  # Deliberately missing adjustment.
+            return result
+
+    reader = YahooHistoryFetcher(NOW.date(), ticker_factory=Client, pause=0,
+                                 sleep=lambda _: None, jitter=lambda: 0)
+    monkeypatch.chdir(tmp_path)
+    Path("config.yaml").write_text("coverage_policy: per_stock\n")
+    monkeypatch.setattr(screener, "datetime", Frozen)
+    monkeypatch.setattr(screener, "_history_fetcher", None)
+    monkeypatch.setattr(screener, "YahooHistoryFetcher", lambda *a, **k: reader)
+    monkeypatch.setattr(screener, "load_tickers", lambda: ["RECOVERED.OL", "BAD.OL", "IPO.OL", "DIVIDEND.OL"])
+    monkeypatch.setattr(screener, "fetch_quote_currency", lambda _: "NOK")
+
+    health = screener.run()
+    assert health["coverage_policy"] == "per_stock" and health["status"] == "degraded"
+    assert health["eligible_tickers"] == ["RECOVERED.OL"]
+    assert reader.cooldown_seconds == ([300] if limited_first else [])
+    rejected = {r["ticker"]: r["reason"] for r in health["excluded"]}
+    assert "incomplete_historical_ohlc" in rejected["BAD.OL"]
+    assert rejected["IPO.OL"] == "insufficient_indicator_warmup"
+    assert "inconsistent_dividend_adjustment" in rejected["DIVIDEND.OL"]
+    records = {r["ticker"]: r for r in read_csv("latest.csv")[0]}
+    assert records["RECOVERED.OL"]["signal"] != "WITHHELD"
+    assert float(records["RECOVERED.OL"]["close"]) == pytest.approx(prices.iloc[-1] / 2)
+    assert float(records["RECOVERED.OL"]["turnover_proxy_median20_nok"]) == pytest.approx(prices.tail(20).median() * 1000)
+    assert all(records[t]["signal"] == "WITHHELD" for t in rejected)
+    diagnostic = next(r for r in reader.diagnostics if r["ticker"] == "RECOVERED.OL")
+    assert diagnostic["recovered_sessions"] == [NOW.date().isoformat()]
+
+    monkeypatch.setattr(build_report, "validate_snapshot", lambda: validate_snapshot(now=NOW))
+    assert build_report.main() == 0
+    prepare_publication(now=NOW)
+    assert validate_publication(now=NOW)["coverage_policy"] == "per_stock"
+    for ticker, reason in rejected.items():
+        assert ticker in Path("summaries/latest.md").read_text()
+        assert reason in Path("index.html").read_text()
+
+
+def test_exhausted_rate_limit_builds_blocked_bundle_with_every_reason(tmp_path, monkeypatch):
+    from yahoo_history import YahooHistoryFetcher
+    from yfinance.exceptions import YFRateLimitError
+    class Frozen(dt.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return NOW.astimezone(tz) if tz else NOW
+    class Client:
+        def history(self, **kwargs):
+            raise YFRateLimitError()
+    reader = YahooHistoryFetcher(NOW.date(), ticker_factory=lambda _: Client(),
+                                 sleep=lambda _: None, jitter=lambda: 0)
+    monkeypatch.chdir(tmp_path)
+    Path('config.yaml').write_text('coverage_policy: per_stock\n')
+    monkeypatch.setattr(screener, 'datetime', Frozen)
+    monkeypatch.setattr(screener, '_history_fetcher', None)
+    monkeypatch.setattr(screener, 'YahooHistoryFetcher', lambda *a, **k: reader)
+    monkeypatch.setattr(screener, 'load_tickers', lambda: ['A.OL', 'B.OL', 'C.OL'])
+    health = screener.run()
+    assert health['status'] == 'blocked' and not health['actionable']
+    assert not health['eligible_tickers'] and len(health['excluded']) == 3
+    assert reader.requests == 3 and reader.rate_limit_exhausted
+    diagnostic = json.loads(Path('fetch_diagnostics.json').read_text())
+    assert diagnostic['cooldown_seconds'] == [300, 600]
+    assert diagnostic['rate_limit_events'] == 3 and diagnostic['rate_limit_exhausted']
+    assert all('yahoo_rate_limited' in r['reason'] for r in health['excluded'])
+    assert all(r['signal'] == 'WITHHELD' for r in read_csv('latest.csv')[0])
+    monkeypatch.setattr(build_report, 'validate_snapshot', lambda: validate_snapshot(now=NOW))
+    assert build_report.main() == 0
+    prepare_publication(now=NOW)
+    assert validate_publication(now=NOW)['status'] == 'blocked'
+    for item in health['excluded']:
+        assert item['ticker'] in Path('summaries/latest.md').read_text()
+        assert item['reason'] in Path('index.html').read_text()
+
+
 @pytest.mark.parametrize("policy,expected", [("per_stock", "degraded"), ("minimum", "degraded"), ("unknown", "blocked")])
 def test_rendered_reader_accepts_partial_contract_and_rejects_unknown_policy(tmp_path, monkeypatch, policy, expected):
     node = shutil.which("node")
