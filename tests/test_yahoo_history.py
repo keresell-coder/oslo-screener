@@ -14,7 +14,7 @@ DAY = dt.date(2026, 9, 18)
 
 def history():
     return pd.DataFrame({"Open": 100., "High": 105., "Low": 98., "Close": 102.,
-                         "Adj Close": 51., "Volume": 1000., "Dividends": 0., "Stock Splits": 0.},
+                         "Adj Close": 102., "Volume": 1000., "Dividends": 0., "Stock Splits": 0.},
                         index=pd.date_range("2026-09-14", "2026-09-18", tz="Europe/Oslo"))
 
 
@@ -32,6 +32,8 @@ def fetcher(reply, **kwargs):
 
 def test_long_response_missing_two_closes_recovers_from_exact_sessions():
     good = history()
+    good.loc[good.index[:-1], "Adj Close"] = 51.
+    good.loc[good.index[-1], "Dividends"] = 51.
     broken = good.copy()
     broken.loc[broken.index[-2:], ['Close', 'Adj Close']] = float('nan')
     def reply(params):
@@ -44,8 +46,8 @@ def test_long_response_missing_two_closes_recovers_from_exact_sessions():
     assert len(calls) == 3 and len(sleeps) == 3
     assert [c['start'] for c in calls[1:]] == ['2026-09-17', '2026-09-18']
     assert [c['end'] for c in calls[1:]] == ['2026-09-18', '2026-09-19']
-    assert actual.Close.tolist() == [51.] * 5
-    assert actual.Open.tolist() == [50.] * 5
+    assert actual.Close.tolist() == [51.] * 4 + [102.]
+    assert actual.Open.tolist() == [50.] * 4 + [100.]
     assert actual.RawClose.tolist() == [102.] * 5
     assert actual.Volume.tolist() == [1000.] * 5
     assert reader.diagnostics[0]['recovered_sessions'] == ['2026-09-17', '2026-09-18']
@@ -67,7 +69,7 @@ def test_complete_history_is_paced_and_excludes_provisional_bar():
     actual = reader.fetch('A.OL')
     assert len(calls) == 1 and sleeps == [.75]
     assert actual.index.max().date() == DAY
-    assert actual.Close.iloc[-1] == 51
+    assert actual.Close.iloc[-1] == 102
 
 
 def test_duplicate_dates_cannot_be_hidden_by_session_retry():
@@ -278,13 +280,26 @@ def dividend_history(adjustment_multiple=1):
     return good
 
 
-def test_consistent_dividend_allows_later_common_adjustment_and_float_noise():
+def test_consistent_dividend_allows_float_noise():
     good = dividend_history()
-    good.loc[good.index[1], 'Adj Close'] *= 1 + 1e-7
+    good['Adj Close'] *= 1 + 1e-7
     reader, _, _ = fetcher(lambda _: good)
     result = reader.fetch('A.OL')
-    assert result.Close.iloc[-1] == 51
-    assert result.Close.iloc[0] == pytest.approx(50.)
+    assert result.Close.iloc[-1] == pytest.approx(102.)
+    assert result.Close.iloc[0] == pytest.approx(100.)
+
+
+@pytest.mark.parametrize("scale", [0.997, 1.003])
+def test_common_adjustment_outside_report_window_is_withheld(scale):
+    # All adjacent dividend ratios still agree after this change of basis.
+    shifted = dividend_history()
+    shifted['Adj Close'] *= scale
+    original = shifted.copy(deep=True)
+    reader, calls, _ = fetcher(lambda _: shifted)
+    with pytest.raises(HistoryUnavailable, match='unverified_terminal_adjustment:2026-09-18'):
+        reader.fetch('A.OL')
+    pd.testing.assert_frame_equal(shifted, original)
+    assert len(calls) == 1 and reader.diagnostics[0]['status'] == 'unavailable'
 
 
 @pytest.mark.parametrize('multiple', [0, .1, 2])

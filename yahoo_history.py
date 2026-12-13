@@ -66,6 +66,10 @@ def validate_dividend_adjustments(frame: pd.DataFrame, events: pd.DataFrame):
     mismatch = check & (expected.le(0) | ~np.isclose(observed, expected, rtol=1e-4, atol=1e-8))
     if mismatch.any():
         raise HistoryUnavailable('inconsistent_dividend_adjustment:' + ','.join(str(d.date()) for d in frame.index[mismatch]))
+    # A later ex-date can rescale the entire window without changing any
+    # adjacent ratio. The last completed session must remain on its own basis.
+    if not factor.empty and not np.isclose(factor.iloc[-1], 1.0, rtol=1e-6, atol=0):
+        raise HistoryUnavailable(f'unverified_terminal_adjustment:{frame.index[-1].date()}')
 
 
 class YahooHistoryFetcher:

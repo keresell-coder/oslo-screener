@@ -13,6 +13,15 @@ coverage loss, with unchanged inputs and observations. See
 [the retry and publication rules](yahoo-rate-limits.md). This is operational
 recovery, not independent source acceptance or a guarantee of daily availability.
 
+## Final session check — 13 December 2026
+
+The ENH.OL rerun for 4 December showed that a later distribution can change
+all adjusted closes by the same factor. Adjacent ratios alone miss that
+change. After retries, the final adjusted close must match the raw close
+within one part per million. Otherwise the report excludes that stock with
+`unverified_terminal_adjustment` and the session date. Earlier dividends
+still undergo the checks below. No prices are rewritten.
+
 ## Dividend consistency guard — 20 November 2026
 
 A private cross-check found that Yahoo's EQNR.OL cash-dividend amount and
