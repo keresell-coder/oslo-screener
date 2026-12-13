@@ -29,6 +29,12 @@ TICKERS_FILE = os.getenv("TICKERS_FILE", "tickers.txt")
 
 DEFAULT_GUARDS = {"min_fetched": 150, "max_removed_pct": 10.0}
 SYMBOL_RE = re.compile(r"^[A-Z0-9\-]+$")
+# The Oslo directory lists subscription rights alongside shares. Match the
+# instrument name, never the ticker suffix (e.g. HUNT is an ordinary share).
+RIGHTS_NAME_RE = re.compile(
+    r"\b(?:TR|SUBSCRIPTION\s+RIGHTS?|TEGNINGSRETT(?:ER)?)(?:\s+\d+)?$",
+    re.IGNORECASE,
+)
 
 
 class SyncError(RuntimeError):
@@ -135,6 +141,7 @@ def rows_to_tickers(rows: list[dict], cfg: dict) -> tuple[list[str], list[str]]:
 
     markets = set(cfg["markets"])
     tickers: set[str] = set()
+    rights: set[str] = set()
     skipped: list[str] = []
 
     for row in rows:
@@ -145,13 +152,17 @@ def rows_to_tickers(rows: list[dict], cfg: dict) -> tuple[list[str], list[str]]:
             skipped.append(f"{symbol or '(tomt symbol)'} – uventet symbolformat ({row['name']})")
             continue
         ticker = normalize(symbol)
+        if RIGHTS_NAME_RE.search(row["name"].strip()):
+            rights.add(ticker)
+            skipped.append(f"{ticker} – tegningsrett ({row['name']})")
+            continue
         if ticker in cfg["exclude"]:
             skipped.append(f"{ticker} – ekskludert i {UNIVERSE_FILE} ({row['name']})")
             continue
         tickers.add(ticker)
 
     for ticker in cfg["include"]:
-        if ticker not in cfg["exclude"]:
+        if ticker not in cfg["exclude"] and ticker not in rights:
             tickers.add(ticker)
 
     return sorted(tickers), skipped
@@ -268,11 +279,8 @@ def main() -> int:
 
     write_instruments(rows, new, Path(TICKERS_FILE).with_name('instruments.csv'))
 
-    if new == current:
-        write_summary(["### Universe sync", "", f"- Ingen endringer ({len(current)} tickers)."])
-        return 0
-
-    write_tickers(new, TICKERS_FILE)
+    if new != current:
+        write_tickers(new, TICKERS_FILE)
     write_summary(format_summary(current, new, skipped, forced))
     return 0
 
