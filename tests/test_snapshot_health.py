@@ -87,7 +87,7 @@ def test_snapshot_expires_at_next_completed_session_not_midnight():
 
 
 def test_calendar_requires_annual_primary_source_review():
-    health = evaluate_snapshot([row()], meta(), dt.datetime.fromisoformat('2027-01-04T18:00:00+01:00'))
+    health = evaluate_snapshot([row()], meta(), dt.datetime.fromisoformat('2028-01-03T18:00:00+01:00'))
     assert 'exchange_calendar_requires_annual_verification' in health['reasons']
     assert health['status'] == 'blocked'
 
@@ -235,3 +235,27 @@ def test_zero_volume_quotes_are_valid_but_live_missing_close_is_blocked(tmp_path
         assert result['last_valid_ohlc_date'] == health['market_data_as_of'] == '2026-09-04'
         assert 'missing_or_invalid_required_session_ohlc' in result['note']
     assert validate_snapshot(now=NOW)['status'] == health['status']
+
+@pytest.mark.parametrize("moment,expected", [
+    ("2027-01-01T18:00:00+01:00", "2026-12-30"),
+    ("2027-01-04T16:44:59+01:00", "2026-12-30"),
+    ("2027-01-04T16:45:00+01:00", "2027-01-04"),
+    ("2027-03-24T13:24:59+01:00", "2027-03-23"),
+    ("2027-03-24T13:25:00+01:00", "2027-03-24"),
+    ("2027-03-29T18:00:00+02:00", "2027-03-24"),
+    ("2027-12-24T18:00:00+01:00", "2027-12-23"),
+    ("2027-12-31T18:00:00+01:00", "2027-12-30"),
+])
+def test_verified_2027_oslo_sessions(moment, expected):
+    assert last_ose_trading_day(dt.datetime.fromisoformat(moment)).isoformat() == expected
+
+
+def test_2027_weekday_closures_match_euronext_oslo():
+    from market_health import is_ose_trading_day
+
+    start = dt.date(2027, 1, 1)
+    days = (start + dt.timedelta(days=i) for i in range(365))
+    assert {day.isoformat() for day in days if day.weekday() < 5 and not is_ose_trading_day(day)} == {
+        "2027-01-01", "2027-03-25", "2027-03-26", "2027-03-29",
+        "2027-05-06", "2027-05-17", "2027-12-24", "2027-12-31",
+    }
