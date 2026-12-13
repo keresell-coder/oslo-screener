@@ -30,6 +30,8 @@ Alle tre markeder (`XOSL`, `XOAS`, `MERK`) er med. Screeneren leser hele `ticker
 
 `instruments.csv` bevarer ISIN og marked for hvert symbol fra samme universsynkronisering. En aksje uten entydig børsidentitet kan ikke bruke børsens prisbackup.
 
+Ukessynken utelater tegningsretter som Euronext merker med `TR`, `Subscription Right(s)` eller `Tegningsrett(er)` sist i instrumentnavnet, også med et etterfølgende nummer. Disse vises i jobbsammendraget selv når aksjelisten er uendret. Filteret bruker navnet, slik at en aksje som `HUNT` beholdes. Bruk `exclude` for andre navneformer.
+
 ```bash
 # hent noterte aksjer fra Euronext og oppdater tickers.txt
 python sync_universe.py

@@ -41,6 +41,47 @@ def test_rows_to_tickers_filters_on_market():
     assert tickers == ["EQNR.OL"]
 
 
+@pytest.mark.parametrize("mic,name", [
+    ("XOAS", "5TH PLANET GAME TR"),
+    ("XOSL", "ATLANTIC SAPPHI TR"),
+    ("MERK", "Example Subscription Rights"),
+    ("MERK", "Example Tegningsretter"),
+    ("XOSL", "Example TR 1"),
+])
+def test_subscription_rights_cannot_be_added_by_include(mic, name):
+    tickers, skipped = make_tickers(
+        [row("5PG", mic, "5TH PLANET GAMES"), row("5PGT", mic, name)],
+        markets=[mic], include=["5PGT.OL"])
+    assert tickers == ["5PG.OL"]
+    assert len(skipped) == 1 and "5PGT.OL" in skipped[0]
+
+
+def test_rights_filter_preserves_ordinary_and_preferred_shares():
+    tickers, skipped = make_tickers([
+        row("JIN", name="JINHUI SHIPP TRANS"), row("QGAS", name="QUESTERRE EN PREF"),
+        row("HUNT", name="HUNTER GROUP"), row("TR", name="TR INVEST")])
+    assert tickers == ["HUNT.OL", "JIN.OL", "QGAS.OL", "TR.OL"]
+    assert skipped == []
+
+
+def test_weekly_sync_removes_rights_from_both_files(tmp_path, monkeypatch, capsys):
+    config = tmp_path / "universe.yaml"
+    config.write_text("markets: [XOAS]\nguards: {min_fetched: 2, max_removed_pct: 50}\n")
+    path = tmp_path / "tickers.txt"
+    path.write_text("5PG.OL\n5PGT.OL\n")
+    rows = [row("5PG", "XOAS", "5TH PLANET GAMES"), row("5PGT", "XOAS", "5TH PLANET GAME TR")]
+    monkeypatch.setattr(sync_universe, "UNIVERSE_FILE", str(config))
+    monkeypatch.setattr(sync_universe, "TICKERS_FILE", str(path))
+    monkeypatch.setattr(sync_universe, "fetch_rows", lambda markets: rows)
+    assert sync_universe.main() == 0
+    assert path.read_text() == "5PG.OL\n"
+    with (tmp_path / "instruments.csv").open() as f:
+        assert [x["ticker"] for x in csv.DictReader(f)] == ["5PG.OL"]
+    capsys.readouterr()
+    assert sync_universe.main() == 0
+    assert "5PGT.OL" in capsys.readouterr().out
+
+
 def make_tickers(rows, **cfg_overrides):
     return sync_universe.rows_to_tickers(rows, make_cfg(**cfg_overrides))
 
