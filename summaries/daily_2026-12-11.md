@@ -2,18 +2,18 @@
 
 Research-only rebound setups. SELL denotes an existing-holder reduction/exit review, never a short instruction. Fixed stop distances and position percentages are legacy heuristics, not executable stops, recommended allocations or loss budgets. Separate KE activity/capacity evidence follows each list. Execution suitability remains unverified; no new liquidity cutoff is introduced.
 
-<!-- snapshot_id=467b72852eb040afbc1b0f4a2823accd -->
+<!-- snapshot_id=fd284db961a6417ea83dcbc9a2b82977 -->
 
 **Forventet avsluttet handelssesjon:** 11.12.2026
 
-**Datastatus:** DEGRADED · 256/292 aktuelle rader
+**Datastatus:** DEGRADED · 256/289 aktuelle rader
 
-**Generert:** 2026-12-13T12:20:48Z · snapshot 467b72852eb040afbc1b0f4a2823accd
+**Generert:** 2026-12-13T13:13:00Z · snapshot fd284db961a6417ea83dcbc9a2b82977
 
 
 **Samlet prosentkrav er midlertidig suspendert. Bare aksjer med aktuelle, gyldige data kan gi signaler.**
 
-**Utelatte aksjer:** 36. Full liste med årsaker står nedenfor.
+**Utelatte aksjer:** 33. Full liste med årsaker står nedenfor.
 
 **Telling:** BUY 5 | SELL 8 | BUY-watch 22 | SELL-watch 12
 
@@ -199,10 +199,9 @@ Disse aksjene er ikke med i signallistene. Manglende data betyr ikke at en aksje
 
 | Aksje | Datastatus | Observasjonsdato | Årsak |
 |---|---|---|---|
-| 2020.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-03-17,2026-04-29 |
+| AHTS.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-03-17,2026-04-29 |
 | AJAXR.OL | invalid | 2026-12-11 | insufficient_indicator_warmup |
 | BINT.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-10 |
-| BRUT.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-10,2026-12-11 |
 | BWLPG.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-03-12,2026-06-11 |
 | BWO.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-21,2026-08-27,2026-11-30 |
 | CADLR.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc: 27 sessions; retry budget exceeded |
@@ -217,21 +216,19 @@ Disse aksjene er ikke med i signallistene. Manglende data betyr ikke at en aksje
 | HAFNI.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-03,2026-09-07 |
 | HEDER.OL | invalid | 2026-12-11 | insufficient_indicator_warmup |
 | HSHP.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-03-16,2026-04-17,2026-05-18,2026-06-19,2026-07-17,2026-08-20,2026-09-17,2026-10-16,2026-11-20 |
-| HYPRO.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-09,2026-12-10,2026-12-11 |
 | IWS.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-04-30 |
 | JAREN.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-09-10 |
 | JIN.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-28 |
 | KCC.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-11-02 |
 | MPCES.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-09-10 |
 | MVW.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28 |
-| NORSE.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-07,2026-12-08,2026-12-09,2026-12-10,2026-12-11 |
+| NGS.OL | invalid | 2026-12-11 | insufficient_indicator_warmup |
 | OCEAN.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28 |
 | OET.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-27,2026-08-13,2026-11-20 |
 | OMC.OL | invalid | 2026-12-11 | insufficient_indicator_warmup |
 | POL.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28 |
 | PROXI.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-03 |
 | PUBLI.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-29,2026-09-29 |
-| RIVER.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-02,2026-12-03,2026-12-04,2026-12-07,2026-12-08,2026-12-09,2026-12-10,2026-12-11 |
 | SNI.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-21,2026-11-24 |
 | SWON.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-27 |
 | WAWI.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-08-26 |

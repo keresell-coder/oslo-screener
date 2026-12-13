@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "467b72852eb040afbc1b0f4a2823accd",
-  "generated_at": "2026-12-13T12:20:48Z",
-  "evaluated_at": "2026-12-13T12:20:48.379253+00:00",
+  "snapshot_id": "fd284db961a6417ea83dcbc9a2b82977",
+  "generated_at": "2026-12-13T13:13:00Z",
+  "evaluated_at": "2026-12-13T13:13:00.878980+00:00",
   "market_data_as_of": "2026-12-11",
   "expected_session": "2026-12-11",
   "valid_until": "2026-12-14T16:45:00+01:00",
@@ -11,14 +11,14 @@
   "reasons": [],
   "coverage_policy": "per_stock",
   "coverage": {
-    "universe_count": 292,
-    "received_count": 292,
+    "universe_count": 289,
+    "received_count": 289,
     "current": 256,
     "stale": 0,
     "missing": 0,
-    "invalid": 36,
-    "current_ratio": 0.8767123287671232,
-    "min_current_ratio": 0.003424657534246575,
+    "invalid": 33,
+    "current_ratio": 0.8858131487889274,
+    "min_current_ratio": 0.0034602076124567475,
     "actionable_count": 256
   },
   "eligible_tickers": [
@@ -281,7 +281,7 @@
   ],
   "excluded": [
     {
-      "ticker": "2020.OL",
+      "ticker": "AHTS.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-03-17,2026-04-29"
@@ -297,12 +297,6 @@
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-10"
-    },
-    {
-      "ticker": "BRUT.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-10,2026-12-11"
     },
     {
       "ticker": "BWLPG.OL",
@@ -389,12 +383,6 @@
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-03-16,2026-04-17,2026-05-18,2026-06-19,2026-07-17,2026-08-20,2026-09-17,2026-10-16,2026-11-20"
     },
     {
-      "ticker": "HYPRO.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-09,2026-12-10,2026-12-11"
-    },
-    {
       "ticker": "IWS.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -431,10 +419,10 @@
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28"
     },
     {
-      "ticker": "NORSE.OL",
-      "market_data_as_of": null,
+      "ticker": "NGS.OL",
+      "market_data_as_of": "2026-12-11",
       "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-07,2026-12-08,2026-12-09,2026-12-10,2026-12-11"
+      "reason": "insufficient_indicator_warmup"
     },
     {
       "ticker": "OCEAN.OL",
@@ -473,12 +461,6 @@
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-29,2026-09-29"
     },
     {
-      "ticker": "RIVER.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-02,2026-12-03,2026-12-04,2026-12-07,2026-12-08,2026-12-09,2026-12-10,2026-12-11"
-    },
-    {
       "ticker": "SNI.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -498,21 +480,21 @@
     }
   ],
   "observation_dates": {
-    "2026-12-11": 261
+    "2026-12-11": 262
   },
   "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
   "artifacts": {
-    "latest.csv": "a27870c26e5f30b147c35bdbfd75e88084e2ac47b13f659ccbaeb4689995380b",
-    "report_2026-12-13T122048Z.csv": "18c575ab7a56e9afa909082d8ccc328b11befa38690b9c405052fa4e736d9e7c",
-    "buy.csv": "16beeee2e9a8f3d1d9ace5d880e0430d66457e6a50d338d912a5bbf73997bb9b",
-    "sell.csv": "73e941f295738de0eeac0cec7a172219688e06aff2b5dd5c322e570e59a4d9cd",
-    "watch_buy.csv": "6880b48eb28a3e3f2986a3b33bfb38245d99d180c3498e1276ec8f63eec65b8a",
-    "watch_sell.csv": "ae6cde3b3a58cf7dee24fa1ce7fd700c74c96bcea642c0a0f5f2dec76c06036a",
-    "signals_only.csv": "48c9bd1178e4c01a1ad9ad7b660c4dda62952e892ba678f3f096902c6b54e7ac",
-    "summaries/daily_2026-12-11.md": "a6865265368bfcb428d137567d1361e12d98dfc8c31c26d6777ba3446ad383c8",
-    "summaries/latest.md": "a6865265368bfcb428d137567d1361e12d98dfc8c31c26d6777ba3446ad383c8",
-    "index.html": "876d1849fb93389607775717c1cd0bad75265c6a6d4b5adf008983df60f980ae",
+    "latest.csv": "5d2f1f7252302c08d7f0851ddb3b4cfbd03fe0889d206ed2919dbd469ad146c1",
+    "report_2026-12-13T131300Z.csv": "ad27ee1af9d8f8119651585850d8c4dbb7e45f527f5fae1e6a15b7c4c4e9a85f",
+    "buy.csv": "94d70a34c37f0d8da3d71cae53952d3536d97f22edeadcd77073b70dd058b65c",
+    "sell.csv": "877e92bb8fbfc6221443cf86c3b7b6554851c2a1d6f866c61ce3f395239ca61c",
+    "watch_buy.csv": "83c1f18330a81f7af289258465e16365809d3d691021dc7c29f8b6aa76ad714d",
+    "watch_sell.csv": "3c9d40245b5bead939647d7fecb4f11cb6b19df44c178af970f658820eec8915",
+    "signals_only.csv": "0e2bc2e2e9111b75a87ee836a75b916ab45e7bb6ca90e1afaba4b15b13b22fea",
+    "summaries/daily_2026-12-11.md": "ca73a8cec0696ad93629148c42beeab0ea361b6032f7e5503014dd7949b9f0a8",
+    "summaries/latest.md": "ca73a8cec0696ad93629148c42beeab0ea361b6032f7e5503014dd7949b9f0a8",
+    "index.html": "5cde3ebbec98fef72ff0a0ef6a811c2a5074da596fe839919332619b5cc27e0e",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "signal_counts": {
@@ -521,7 +503,7 @@
     "BUY-watch": 22,
     "SELL-watch": 12,
     "NEUTRAL": 209,
-    "WITHHELD": 36
+    "WITHHELD": 33
   },
   "source": "Yahoo Finance adjusted daily OHLC via yfinance"
 }
