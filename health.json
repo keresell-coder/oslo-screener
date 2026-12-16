@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "2e8a5a61e4a446bd99ce8e73bb87e2f0",
-  "generated_at": "2026-12-16T10:24:16Z",
-  "evaluated_at": "2026-12-16T10:24:16.410032+00:00",
+  "snapshot_id": "0631f6fcaf0b43cfbdb9b634ad7bf0e3",
+  "generated_at": "2026-12-16T14:53:52Z",
+  "evaluated_at": "2026-12-16T14:53:52.696435+00:00",
   "market_data_as_of": "2026-12-15",
   "expected_session": "2026-12-15",
   "valid_until": "2026-12-16T16:45:00+01:00",
@@ -317,9 +317,9 @@
     },
     {
       "ticker": "CDLR.OL",
-      "market_data_as_of": "2026-12-15",
+      "market_data_as_of": null,
       "data_status": "invalid",
-      "reason": "insufficient_indicator_warmup"
+      "reason": "error: HistoryUnavailable: no_completed_session_bars"
     },
     {
       "ticker": "CMBTO.OL",
@@ -485,21 +485,21 @@
     }
   ],
   "observation_dates": {
-    "2026-12-15": 261
+    "2026-12-15": 260
   },
   "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
   "artifacts": {
-    "latest.csv": "0728d8405b3f4d690c483e5306ac34f584e1c5f6250d420344f0268440387355",
-    "report_2026-12-16T102416Z.csv": "0b0aabbc35bc22e52bd2be167b8e9811ea9801db86630b7548afbd075e9ae388",
-    "buy.csv": "e7186ef82481a23f1c8593c90c1486b7e3b5f6e1abcc0141e9b9c0977d05b3e2",
-    "sell.csv": "787b16d18d6df0fca44857b9bee94cf58c854d9d5b9a72cabec974ac2c3045f0",
-    "watch_buy.csv": "65e790d436ad27daf6fcd3f6921d7dbe2525eef59df299c99235342ea6274b1c",
-    "watch_sell.csv": "f2966f92ac63670ce43e6fb7d159e436d1dfb1cc4e1917c94e48916f6f51f56b",
-    "signals_only.csv": "6bd518a87f39c352124eba0fd10b678010a9266e78c1ca8125e0c29fdc4bff21",
-    "summaries/daily_2026-12-15.md": "79d8e5265f12ce59418def5302098679ece9c077c511c284262a45c9a1739ece",
-    "summaries/latest.md": "79d8e5265f12ce59418def5302098679ece9c077c511c284262a45c9a1739ece",
-    "index.html": "09c56ae6cd5282ac34d17cb0f3e9084ba6c58a6d88a3f765994173a1c12c98c1",
+    "latest.csv": "96ba8f5aac5ee8ddd516bbf29fa9c62dd794083d0190177d2f36e7e99542658c",
+    "report_2026-12-16T145352Z.csv": "eaf512889c06ec2224a02723f22bc2c9ba0ba5a1556d9e4149c163824e32526c",
+    "buy.csv": "113dffbe7b958e518b0800bec770e7db195827ea98286e75a712212e10312f3a",
+    "sell.csv": "8cb72c33d1237a7b4082731a1ecfb8f442d323f47e9de3b80d75576772ce2982",
+    "watch_buy.csv": "dd92292df661c60f9c229c497a0af61bbeec0957d5f75d623cdf1900c1051812",
+    "watch_sell.csv": "e839df70da221e9de90b7a3a5a4d7386ab8b38e683b11f78591e50b0b472eecf",
+    "signals_only.csv": "99e69a2ec8e15087a31ab978a3434ff49a572f8f87790e1a4b9d4d5787b6db7a",
+    "summaries/daily_2026-12-15.md": "1242516bf96de7a5fcbdf068464138b018371d8fe18e91a83baaca9c5c4640d6",
+    "summaries/latest.md": "1242516bf96de7a5fcbdf068464138b018371d8fe18e91a83baaca9c5c4640d6",
+    "index.html": "2574b6960946df3510b42969ab5c5b77c0a2aac4493ee1f17aac96fc38efdbee",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "signal_counts": {

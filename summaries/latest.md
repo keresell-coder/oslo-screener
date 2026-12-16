@@ -2,13 +2,13 @@
 
 Research-only rebound setups. SELL denotes an existing-holder reduction/exit review, never a short instruction. Fixed stop distances and position percentages are legacy heuristics, not executable stops, recommended allocations or loss budgets. Separate KE activity/capacity evidence follows each list. Execution suitability remains unverified; no new liquidity cutoff is introduced.
 
-<!-- snapshot_id=2e8a5a61e4a446bd99ce8e73bb87e2f0 -->
+<!-- snapshot_id=0631f6fcaf0b43cfbdb9b634ad7bf0e3 -->
 
 **Forventet avsluttet handelssesjon:** 15.12.2026
 
 **Datastatus:** DEGRADED · 255/289 aktuelle rader
 
-**Generert:** 2026-12-16T10:24:16Z · snapshot 2e8a5a61e4a446bd99ce8e73bb87e2f0
+**Generert:** 2026-12-16T14:53:52Z · snapshot 0631f6fcaf0b43cfbdb9b634ad7bf0e3
 
 
 **Samlet prosentkrav er midlertidig suspendert. Bare aksjer med aktuelle, gyldige data kan gi signaler.**
@@ -217,7 +217,7 @@ Disse aksjene er ikke med i signallistene. Manglende data betyr ikke at en aksje
 | BWLPG.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-11 |
 | BWO.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-21,2026-08-27,2026-11-30 |
 | CADLR.OL | invalid | — | error: HistoryUnavailable: no_completed_session_bars |
-| CDLR.OL | invalid | 2026-12-15 | insufficient_indicator_warmup |
+| CDLR.OL | invalid | — | error: HistoryUnavailable: no_completed_session_bars |
 | CMBTO.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-14,2026-06-02,2026-10-15,2026-12-08 |
 | COSH.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-11-25 |
 | CTUS.OL | invalid | 2026-12-15 | insufficient_indicator_warmup |
