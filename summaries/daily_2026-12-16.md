@@ -2,13 +2,13 @@
 
 Research-only rebound setups. SELL denotes an existing-holder reduction/exit review, never a short instruction. Fixed stop distances and position percentages are legacy heuristics, not executable stops, recommended allocations or loss budgets. Separate KE activity/capacity evidence follows each list. Execution suitability remains unverified; no new liquidity cutoff is introduced.
 
-<!-- snapshot_id=3b6f821e089b47948582909037e5ce17 -->
+<!-- snapshot_id=be5cfbfb95824e84a58e74f59c2c4ce2 -->
 
 **Forventet avsluttet handelssesjon:** 16.12.2026
 
 **Datastatus:** DEGRADED · 225/289 aktuelle rader
 
-**Generert:** 2026-12-17T01:12:47Z · snapshot 3b6f821e089b47948582909037e5ce17
+**Generert:** 2026-12-17T03:41:09Z · snapshot be5cfbfb95824e84a58e74f59c2c4ce2
 
 
 **Samlet prosentkrav er midlertidig suspendert. Bare aksjer med aktuelle, gyldige data kan gi signaler.**
@@ -91,7 +91,7 @@ NKR.OL kvalifiserte via gatekeeper (RSI≥65 & ned-dag). MACD støtter (✅). AD
 | RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | GIGA.OL | 2.30 | 20.79 | -1.32 | -0.03 ◻️ | -45.76 ❌ | 47 🟢 | RSI6 14 ⚪ · MFI 19 ⚪ |
 | RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | GSF.OL | 20.42 | 34.28 | -1.67 | -0.06 ❌ | -8.68 ❌ | 31 🟢 | RSI6 26 ⚪ · MFI 37 ⚪ |
 | RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | HBC.OL | 0.90 | 32.57 | -0.18 | -0.00 ◻️ | -20.80 ❌ | 26 🟢 | RSI6 31 ⚪ · MFI 12 ⚪ |
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | HDLY.OL | 10.45 | 34.25 | -1.73 | 0.34 ✅ | -31.50 ❌ | 43 🟢 | RSI6 41 ⚪ · MFI 27 ⚪ |
+| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | HDLY.OL | 10.45 | 34.25 | -1.73 | 0.34 ✅ | -31.50 ❌ | 43 🟢 | RSI6 41 ⚪ · MFI 26 ⚪ |
 | RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | IOX.OL | 1.52 | 34.34 | -1.71 | -0.00 ◻️ | -27.78 ❌ | 27 🟢 | RSI6 28 ⚪ · MFI 45 ⚪ |
 | RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | KLDVK.OL | 1.10 | 23.16 | -8.54 | 0.02 ◻️ | -60.17 ❌ | 33 🟢 | RSI6 10 ⚪ · MFI 6 ⚪ |
 | RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | LOKO.OL | 0.35 | 23.66 | -0.76 | -0.00 ◻️ | -33.86 ❌ | 14 ⚠️ | RSI6 13 ⚪ · MFI 26 ⚪ |
@@ -195,9 +195,9 @@ NKR.OL kvalifiserte via gatekeeper (RSI≥65 & ned-dag). MACD støtter (✅). AD
 
 **PEXIP.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 14,889,955; NOK 100k / 500k orders = 0.67% / 3.36% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**SATS.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 21,273,794; NOK 100k / 500k orders = 0.47% / 2.35% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**SATS.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 21,625,111; NOK 100k / 500k orders = 0.46% / 2.31% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**SMOP.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 18,420,758; NOK 100k / 500k orders = 0.54% / 2.71% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**SMOP.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 18,530,560; NOK 100k / 500k orders = 0.54% / 2.70% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 **TECH.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-24 to 2026-12-16, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 694,808; NOK 100k / 500k orders = 14.39% / 71.96% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
@@ -220,7 +220,6 @@ Disse aksjene er ikke med i signallistene. Manglende data betyr ikke at en aksje
 | AKVA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16 |
 | BCS.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16 |
 | BINT.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-10 |
-| BMA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16 |
 | BSP.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16 |
 | BWLPG.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-11 |
 | BWO.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-21,2026-08-27,2026-11-30 |
@@ -262,6 +261,7 @@ Disse aksjene er ikke med i signallistene. Manglende data betyr ikke at en aksje
 | OCEAN.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28 |
 | OET.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-27,2026-08-13,2026-11-20 |
 | OMC.OL | invalid | 2026-12-16 | insufficient_indicator_warmup |
+| OTOVO.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16 |
 | PLGC.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16 |
 | POL.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28 |
 | PROXI.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-03 |

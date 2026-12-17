@@ -22,7 +22,7 @@
 <main>
   <h1>Oslo Screener</h1>
   <p>Daily technical research candidates from completed Oslo market sessions.</p>
-  <!-- snapshot_id=3b6f821e089b47948582909037e5ce17 -->
+  <!-- snapshot_id=be5cfbfb95824e84a58e74f59c2c4ce2 -->
   <section id="health-panel" class="status" data-status="unavailable" aria-live="polite">
     <strong id="health-status">Not verified</strong>
     <p id="health-reason">Checking the published source health. Do not treat this snapshot as current until verification succeeds.</p>
@@ -30,10 +30,10 @@
   <dl>
     <dt>Latest usable market observation</dt><dd id="observation">2026-12-16</dd>
     <dt>Expected completed session at generation</dt><dd id="expected-session">2026-12-16</dd>
-    <dt>Snapshot generated</dt><dd>2026-12-17T01:12:47Z</dd>
+    <dt>Snapshot generated</dt><dd>2026-12-17T03:41:09Z</dd>
     <dt>Coverage at publication</dt><dd id="coverage">225 / 289 current · 0 stale · 0 missing · 64 invalid</dd>
     <dt>Validity deadline</dt><dd id="valid-until">2026-12-17T16:45:00+01:00</dd>
-    <dt>Snapshot ID</dt><dd>3b6f821e089b47948582909037e5ce17</dd>
+    <dt>Snapshot ID</dt><dd>be5cfbfb95824e84a58e74f59c2c4ce2</dd>
   </dl>
   
   <p class="status" id="coverage-policy">The overall percentage requirement is temporarily suspended. Only stocks passing the individual data checks can produce signals.</p>
@@ -61,8 +61,6 @@
       <tr><td>BCS.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16</td></tr>
       
       <tr><td>BINT.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-10</td></tr>
-      
-      <tr><td>BMA.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16</td></tr>
       
       <tr><td>BSP.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16</td></tr>
       
@@ -146,6 +144,8 @@
       
       <tr><td>OMC.OL</td><td>invalid</td><td>2026-12-16</td><td>insufficient_indicator_warmup</td></tr>
       
+      <tr><td>OTOVO.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16</td></tr>
+      
       <tr><td>PLGC.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16</td></tr>
       
       <tr><td>POL.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28</td></tr>
@@ -187,7 +187,7 @@
 <script>
 (() => {
   "use strict";
-  const snapshotId = "3b6f821e089b47948582909037e5ce17";
+  const snapshotId = "be5cfbfb95824e84a58e74f59c2c4ce2";
   const schema = "oslo_screener.health.v1";
   const byId = (id) => document.getElementById(id);
   const labels = {current: "Source checks passed", degraded: "Limited coverage", blocked: "Checks blocked", unavailable: "Not verified"};

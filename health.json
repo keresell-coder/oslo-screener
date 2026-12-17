@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "3b6f821e089b47948582909037e5ce17",
-  "generated_at": "2026-12-17T01:12:47Z",
-  "evaluated_at": "2026-12-17T01:12:47.721393+00:00",
+  "snapshot_id": "be5cfbfb95824e84a58e74f59c2c4ce2",
+  "generated_at": "2026-12-17T03:41:09Z",
+  "evaluated_at": "2026-12-17T03:41:09.063089+00:00",
   "market_data_as_of": "2026-12-16",
   "expected_session": "2026-12-16",
   "valid_until": "2026-12-17T16:45:00+01:00",
@@ -82,7 +82,6 @@
     "NBX.OL",
     "NOM.OL",
     "LSG.OL",
-    "OTOVO.OL",
     "AFISH.OL",
     "HKY.OL",
     "SPOL.OL",
@@ -233,6 +232,7 @@
     "STST.OL",
     "RING.OL",
     "PHO.OL",
+    "BMA.OL",
     "BRG.OL",
     "SUBC.OL",
     "APR.OL",
@@ -284,12 +284,6 @@
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-10"
-    },
-    {
-      "ticker": "BMA.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16"
     },
     {
       "ticker": "BSP.OL",
@@ -538,6 +532,12 @@
       "reason": "insufficient_indicator_warmup"
     },
     {
+      "ticker": "OTOVO.OL",
+      "market_data_as_of": null,
+      "data_status": "invalid",
+      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16"
+    },
+    {
       "ticker": "PLGC.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -640,16 +640,16 @@
   "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
   "artifacts": {
-    "latest.csv": "149c3b0b4e3657051ff5d999b7707e120ffbbc0c9fd822d34cb755eae689ac96",
-    "report_2026-12-17T011247Z.csv": "6dd3f87d65991f5eabcc1020c7e82660f7f52c54fafb4186ce1ca8eda175087e",
-    "buy.csv": "de24d14567a591ee6ddca9936dd13778147eb94c5a65d89995dfa90bf91dc250",
-    "sell.csv": "c684e558cebf0286c2180313e69031ee4ecd6a5e58cd8aa6aa834b6898778f0a",
-    "watch_buy.csv": "ef3a838a53953f53316626f524e160d4eff5a2f1b6f235b3a1c6178af0370c2f",
-    "watch_sell.csv": "acf055445e94dac9908addf2ccdc084e55d44241b845df1da7be5be31e3e620e",
-    "signals_only.csv": "97cc5e9a8673f1a6aad4a9480653183ecd9314ba3a736927dc1ae1ddbc368d16",
-    "summaries/daily_2026-12-16.md": "b4f236d8490c1a7f8cc838bd42223792732675e4dbcc88b4414ef140506dcbda",
-    "summaries/latest.md": "b4f236d8490c1a7f8cc838bd42223792732675e4dbcc88b4414ef140506dcbda",
-    "index.html": "61a63bd3093109804f5d971abc60e1d48ea5f0bc6899c661cde967c63465e167",
+    "latest.csv": "91c49d896bb2ec9b99965d3077efa6ff692227a079a90e6261d528c7d8973fd3",
+    "report_2026-12-17T034109Z.csv": "17db4144df1bfc7b89394129a170e73f3cbffd891b941fa7bb0c0e30bddcba17",
+    "buy.csv": "35d370a72238fc5548620b2f828f822b617c48956550d8841c89449db9f975f9",
+    "sell.csv": "73b07771c5176f0693cf78dfc04c085b1432c24de67936c7601452f0c125133b",
+    "watch_buy.csv": "ab9801f693ac04b53dfe1ea38d6f85c32f24e22eccfe1368a22d468231a73a2a",
+    "watch_sell.csv": "ec1db77752d18242099b5ff2d83fe52422a1a96c42b9346aad0adfa964ac9625",
+    "signals_only.csv": "3d4ad7a3390945e8cace76df57a9213386c7c5bd15e4a6412722901103443dea",
+    "summaries/daily_2026-12-16.md": "39c4823ff1f15f6c17858cab9df74d93f3c6ea13aeab8656c5eef9c57d94e540",
+    "summaries/latest.md": "39c4823ff1f15f6c17858cab9df74d93f3c6ea13aeab8656c5eef9c57d94e540",
+    "index.html": "032f813c9eb7ad190345cd482f311d50ff7ae0bb67f6d12884c8199d443e8869",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "signal_counts": {
