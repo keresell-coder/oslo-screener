@@ -2,13 +2,13 @@
 
 Research-only rebound setups. SELL denotes an existing-holder reduction/exit review, never a short instruction. Fixed stop distances and position percentages are legacy heuristics, not executable stops, recommended allocations or loss budgets. Separate KE activity/capacity evidence follows each list. Execution suitability remains unverified; no new liquidity cutoff is introduced.
 
-<!-- snapshot_id=758abfc65a36455a9500d54d5e598463 -->
+<!-- snapshot_id=3f956c2dc98146c7a1cf14e9d0aa4e53 -->
 
 **Forventet avsluttet handelssesjon:** 17.12.2026
 
 **Datastatus:** DEGRADED · 224/289 aktuelle rader
 
-**Generert:** 2026-12-17T23:14:41Z · snapshot 758abfc65a36455a9500d54d5e598463
+**Generert:** 2026-12-18T02:51:43Z · snapshot 3f956c2dc98146c7a1cf14e9d0aa4e53
 
 
 **Samlet prosentkrav er midlertidig suspendert. Bare aksjer med aktuelle, gyldige data kan gi signaler.**
