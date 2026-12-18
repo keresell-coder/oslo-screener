@@ -2,73 +2,58 @@
 
 Research-only rebound setups. SELL denotes an existing-holder reduction/exit review, never a short instruction. Fixed stop distances and position percentages are legacy heuristics, not executable stops, recommended allocations or loss budgets. Separate KE activity/capacity evidence follows each list. Execution suitability remains unverified; no new liquidity cutoff is introduced.
 
-<!-- snapshot_id=b9402fe66b9b4e4aa5fb2e252c796a98 -->
+<!-- snapshot_id=ead3c28d65894f239eb85dfbc015511a -->
 
-**Forventet avsluttet handelssesjon:** 17.12.2026
+**Forventet avsluttet handelssesjon:** 18.12.2026
 
-**Datastatus:** DEGRADED · 255/289 aktuelle rader
+**Datastatus:** DEGRADED · 214/289 aktuelle rader
 
-**Generert:** 2026-12-18T10:05:13Z · snapshot b9402fe66b9b4e4aa5fb2e252c796a98
+**Generert:** 2026-12-18T23:14:19Z · snapshot ead3c28d65894f239eb85dfbc015511a
 
 
 **Samlet prosentkrav er midlertidig suspendert. Bare aksjer med aktuelle, gyldige data kan gi signaler.**
 
-**Utelatte aksjer:** 34. Full liste med årsaker står nedenfor.
+**Utelatte aksjer:** 75. Full liste med årsaker står nedenfor.
 
-**Telling:** BUY 9 | SELL 3 | BUY-watch 15 | SELL-watch 17
+**Telling:** BUY 4 | SELL 3 | BUY-watch 12 | SELL-watch 17
 
 
 ## Rebound setups — review (legacy BUY codes)
 
 | Context count (heuristic) | Ticker | Close | RSI14 | ΔRSI | MACD | SMA% | ADX | Sec. |
 |---:|:------|-----:|-----:|-----:|:----:|:----:|:---:|:----|
-| 2 | CYVIZ.OL | 12.20 | 33.87 | +2.13 | 0.29 ✅ | -32.61 ❌ | 42 🟢 | RSI6 51 ⚪ · MFI 8 🔴 |
-| 1 | AIX.OL | 2.61 | 24.69 | +0.97 | -0.05 ❌ | -16.20 ❌ | 65 🟢 | RSI6 13 ⚠️ · MFI 3 🔴 |
-| 1 | EQVA.OL | 1.90 | 31.18 | +6.78 | -0.02 ◻️ | -20.47 ❌ | 46 🟢 | RSI6 32 ⚪ · MFI 13 🔴 |
-| 1 | VAR.OL | 42.55 | 34.94 | +5.31 | -0.01 ◻️ | -13.24 ❌ | 37 🟢 | RSI6 38 ⚪ · MFI 55 🟢 |
-| 1 | BNOR.OL | 489.00 | 34.00 | +4.04 | -0.11 ❌ | -11.60 ❌ | 35 🟢 | RSI6 34 ⚪ · MFI 46 ⚪ |
-| 1 | STRO.OL | 9.36 | 33.29 | +2.73 | -0.25 ❌ | -10.91 ❌ | 34 🟢 | RSI6 21 ⚪ · MFI 40 🔴 |
-| 1 | GSF.OL | 20.46 | 34.87 | +0.59 | -0.07 ❌ | -8.28 ❌ | 31 🟢 | RSI6 27 ⚪ · MFI 42 ⚪ |
-| 0 | HPUR.OL | 2.20 | 33.21 | +2.41 | -0.02 ◻️ | -42.55 ❌ | 25 ⚪ | RSI6 34 ⚪ · MFI 24 🔴 |
-| 0 | BAKKA.OL | 397.20 | 33.59 | +3.69 | -1.87 ❌ | -8.02 ❌ | 25 ⚪ | RSI6 28 ⚪ · MFI 21 🔴 |
+| 2 | GENO.OL | 13.44 | 32.71 | +4.72 | 0.17 ✅ | -20.39 ❌ | 41 🟢 | RSI6 44 ⚪ · MFI 41 ⚪ |
+| 1 | 5PG.OL | 0.49 | 28.09 | +1.63 | 0.02 ◻️ | -33.01 ❌ | 40 🟢 | RSI6 40 ⚪ · MFI 21 🔴 |
+| 1 | INSTA.OL | 4.26 | 27.12 | +4.06 | -0.05 ◻️ | -11.87 ❌ | 31 🟢 | RSI6 23 ⚪ · MFI 5 🔴 |
+| 0 | LOKO.OL | 0.36 | 28.03 | +5.19 | -0.00 ◻️ | -30.97 ❌ | 16 ⚠️ | RSI6 28 ⚪ · MFI 26 🔴 |
 
-**CYVIZ.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 10/60 zero-volume sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 146,146; NOK 100k / 500k orders = 68.42% / 342.12% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**GENO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 3,120,039; NOK 100k / 500k orders = 3.21% / 16.03% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**AIX.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 18/60 zero-volume sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,085; NOK 100k / 500k orders = 9216.59% / 46082.95% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**5PG.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 131,195; NOK 100k / 500k orders = 76.22% / 381.11% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**EQVA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 81,846; NOK 100k / 500k orders = 122.18% / 610.90% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**INSTA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 498,540; NOK 100k / 500k orders = 20.06% / 100.29% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**VAR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 281,056,437; NOK 100k / 500k orders = 0.04% / 0.18% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
-
-**BNOR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 30,066,064; NOK 100k / 500k orders = 0.33% / 1.66% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
-
-**STRO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 430,700; NOK 100k / 500k orders = 23.22% / 116.09% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
-
-**GSF.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 5,911,231; NOK 100k / 500k orders = 1.69% / 8.46% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
-
-**HPUR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 399,125; NOK 100k / 500k orders = 25.05% / 125.27% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
-
-**BAKKA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 59,044,583; NOK 100k / 500k orders = 0.17% / 0.85% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**LOKO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,697,963; NOK 100k / 500k orders = 5.89% / 29.45% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 
 **Example rule qualification (not a validated priority)**
 
-CYVIZ.OL kvalifiserte via gatekeeper (RSI≤35 & opp-dag). MACD støtter (✅). ADX≥25 (🟢).
+GENO.OL kvalifiserte via gatekeeper (RSI≤35 & opp-dag). MACD støtter (✅). ADX≥25 (🟢).
 
 
 ## Reduction/exit review setups — not short (legacy SELL codes)
 
 | Context count (heuristic) | Ticker | Close | RSI14 | ΔRSI | MACD | SMA% | ADX | Sec. |
 |---:|:------|-----:|-----:|-----:|:----:|:----:|:---:|:----|
-| 1 | NSKOG.OL | 41.95 | 70.16 | -1.44 | 0.58 ❌ | 9.12 ❌ | 32 🟢 | RSI6 80 ⚠️ · MFI 83 🔴 |
-| 1 | DFENS.OL | 17.10 | 78.77 | -3.08 | 0.40 ❌ | 29.54 ❌ | 30 🟢 | RSI6 85 ⚠️ · MFI 94 🔴 |
-| 0 | TECH.OL | 2.17 | 68.29 | -0.85 | 0.09 ❌ | 28.27 ❌ | 22 ⚪ | RSI6 87 ⚠️ · MFI 90 🔴 |
+| 1 | NSKOG.OL | 41.90 | 69.66 | -0.50 | 0.49 ❌ | 9.11 ❌ | 32 🟢 | RSI6 79 ⚪ · MFI 72 🔴 |
+| 1 | DFENS.OL | 16.95 | 76.44 | -2.32 | 0.36 ❌ | 27.65 ❌ | 31 🟢 | RSI6 80 ⚪ · MFI 87 🔴 |
+| 1 | HUNT.OL | 27.95 | 69.08 | -6.82 | 0.49 ❌ | 42.74 ❌ | 30 🟢 | RSI6 70 ⚪ · MFI 73 🔴 |
 
-**NSKOG.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 5,536,351; NOK 100k / 500k orders = 1.81% / 9.03% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**NSKOG.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 5,536,351; NOK 100k / 500k orders = 1.81% / 9.03% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**DFENS.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 10,869,526; NOK 100k / 500k orders = 0.92% / 4.60% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**DFENS.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 12,089,634; NOK 100k / 500k orders = 0.83% / 4.14% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**TECH.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 694,808; NOK 100k / 500k orders = 14.39% / 71.96% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**HUNT.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 108,012,288; NOK 100k / 500k orders = 0.09% / 0.46% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 
 **Example rule qualification (not a validated priority)**
@@ -80,108 +65,99 @@ NSKOG.OL kvalifiserte via gatekeeper (RSI≥65 & ned-dag). ADX≥25 (🟢).
 
 | Missing setup conditions (not ranked) | Ticker | Close | RSI14 | ΔRSI | MACD | SMA% | ADX | Sec. |
 |:-------|:------|-----:|-----:|-----:|:----:|:----:|:---:|:----|
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | 5PG.OL | 0.49 | 26.46 | -1.16 | 0.01 ◻️ | -34.72 ❌ | 41 🟢 | RSI6 35 ⚪ · MFI 25 ⚪ |
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | CAVEN.OL | 3.45 | 33.13 | -1.07 | -0.03 ◻️ | -24.06 ❌ | 20 ⚠️ | RSI6 27 ⚪ · MFI 26 ⚪ |
-| RSI <=35 met; Needs up-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | DELIA.OL | 15.10 | 28.11 | +0.00 | -0.19 ❌ | -13.66 ❌ | 36 🟢 | RSI6 22 ⚪ · MFI 22 ⚪ |
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | GENO.OL | 13.20 | 27.99 | -0.46 | 0.15 ✅ | -22.43 ❌ | 41 🟢 | RSI6 21 ⚪ · MFI 31 ⚪ |
-| RSI <=35 met; Needs up-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | GIGA.OL | 2.30 | 20.79 | +0.00 | -0.03 ◻️ | -45.08 ❌ | 49 🟢 | RSI6 14 ⚪ · MFI 19 ⚪ |
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | HBC.OL | 0.88 | 30.72 | -1.85 | -0.00 ◻️ | -21.90 ❌ | 25 🟢 | RSI6 26 ⚪ · MFI 12 ⚪ |
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | HDLY.OL | 10.40 | 33.90 | -0.35 | 0.32 ✅ | -30.76 ❌ | 43 🟢 | RSI6 39 ⚪ · MFI 35 ⚪ |
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | HERMA.OL | 13.00 | 17.79 | -14.80 | -0.07 ❌ | -9.92 ❌ | 82 🟢 | RSI6 7 ⚪ · MFI 26 ⚪ |
-| RSI <=35 met; Needs up-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | HSPG.OL | 113.00 | 30.41 | +0.00 | -1.01 ❌ | -8.32 ❌ | 22 ⚪ | RSI6 23 ⚪ · MFI 43 ⚪ |
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | INSTA.OL | 4.20 | 23.06 | -43.75 | -0.03 ◻️ | -13.34 ❌ | 28 🟢 | RSI6 17 ⚪ · MFI 1 ⚪ |
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | KING.OL | 0.65 | 34.06 | -3.17 | -0.02 ◻️ | -12.35 ❌ | 14 ⚠️ | RSI6 18 ⚪ · MFI 4 ⚪ |
-| RSI <=35 met; Needs up-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | KLDVK.OL | 1.10 | 23.16 | +0.00 | 0.00 ◻️ | -59.14 ❌ | 34 🟢 | RSI6 10 ⚪ · MFI 4 ⚪ |
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | LOKO.OL | 0.34 | 22.84 | -0.82 | -0.00 ◻️ | -34.37 ❌ | 15 ⚠️ | RSI6 12 ⚪ · MFI 22 ⚪ |
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | NISB.OL | 100.00 | 32.94 | -21.12 | -0.22 ❌ | -3.99 ❌ | 13 ⚠️ | RSI6 18 ⚪ · MFI 59 ⚪ |
-| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | OTOVO.OL | 6.50 | 31.58 | -6.21 | -0.05 ◻️ | -19.28 ❌ | 22 ⚪ | RSI6 27 ⚪ · MFI 9 ⚪ |
+| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | AFISH.OL | 18.50 | 29.71 | -8.45 | -0.16 ❌ | -17.03 ❌ | 27 🟢 | RSI6 12 ⚪ · MFI 7 ⚪ |
+| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | BCS.OL | 5.36 | 34.90 | -5.89 | -0.06 ❌ | -14.08 ❌ | 21 ⚪ | RSI6 32 ⚪ · MFI 34 ⚪ |
+| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | CAVEN.OL | 3.30 | 30.74 | -2.40 | -0.04 ◻️ | -26.77 ❌ | 21 ⚪ | RSI6 23 ⚪ · MFI 21 ⚪ |
+| RSI <=35 met; Needs up-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | GIGA.OL | 2.30 | 20.79 | +0.00 | -0.01 ◻️ | -44.37 ❌ | 50 🟢 | RSI6 14 ⚪ · MFI 32 ⚪ |
+| RSI <=35 met; Needs up-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | HBC.OL | 0.88 | 30.72 | +0.00 | -0.00 ◻️ | -21.21 ❌ | 26 🟢 | RSI6 26 ⚪ · MFI 11 ⚪ |
+| RSI <=35 met; Needs up-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | HDLY.OL | 10.40 | 33.90 | +0.00 | 0.30 ✅ | -29.63 ❌ | 42 🟢 | RSI6 39 ⚪ · MFI 88 ⚪ |
+| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | HPUR.OL | 2.18 | 32.94 | -0.27 | -0.00 ◻️ | -42.31 ❌ | 25 ⚪ | RSI6 33 ⚪ · MFI 26 ⚪ |
+| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | IOX.OL | 1.51 | 34.81 | -1.49 | 0.00 ◻️ | -26.64 ❌ | 28 🟢 | RSI6 30 ⚪ · MFI 39 ⚪ |
+| RSI <=35 met; Needs up-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | KING.OL | 0.65 | 34.06 | +0.00 | -0.02 ◻️ | -12.47 ❌ | 15 ⚠️ | RSI6 18 ⚪ · MFI 4 ⚪ |
+| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | KLDVK.OL | 1.06 | 22.59 | -0.56 | -0.00 ◻️ | -59.47 ❌ | 36 🟢 | RSI6 9 ⚪ · MFI 3 ⚪ |
+| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | OTOVO.OL | 6.34 | 29.89 | -1.69 | -0.06 ❌ | -20.65 ❌ | 24 ⚪ | RSI6 24 ⚪ · MFI 8 ⚪ |
+| RSI <=35 met; Needs up-close (current down); SMA50/MACD are confirmations only, not missing hard gates | STRO.OL | 9.26 | 32.52 | -0.77 | -0.29 ❌ | -11.77 ❌ | 34 🟢 | RSI6 20 ⚪ · MFI 44 ⚪ |
 
-**5PG.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 148,533; NOK 100k / 500k orders = 67.33% / 336.63% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**AFISH.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 13/60 zero-volume sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 3,296; NOK 100k / 500k orders = 3033.61% / 15168.06% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**CAVEN.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 74,194; NOK 100k / 500k orders = 134.78% / 673.91% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**BCS.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 221,704; NOK 100k / 500k orders = 45.11% / 225.53% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**DELIA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,035,790; NOK 100k / 500k orders = 9.65% / 48.27% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**CAVEN.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 80,575; NOK 100k / 500k orders = 124.11% / 620.54% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**GENO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 3,120,039; NOK 100k / 500k orders = 3.21% / 16.03% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**GIGA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 142,952; NOK 100k / 500k orders = 69.95% / 349.77% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**GIGA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 140,027; NOK 100k / 500k orders = 71.41% / 357.07% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**HBC.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 1/60 zero-volume sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 85,582; NOK 100k / 500k orders = 116.85% / 584.24% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**HBC.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 1/60 zero-volume sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 85,582; NOK 100k / 500k orders = 116.85% / 584.24% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**HDLY.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 51,935; NOK 100k / 500k orders = 192.55% / 962.74% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**HDLY.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 43,355; NOK 100k / 500k orders = 230.65% / 1153.27% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**HPUR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 367,346; NOK 100k / 500k orders = 27.22% / 136.11% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**HERMA.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 8/60 zero-volume sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 20,937; NOK 100k / 500k orders = 477.62% / 2388.12% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**IOX.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 93,412; NOK 100k / 500k orders = 107.05% / 535.27% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**HSPG.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 37/60 zero-volume sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). Order-size comparison unavailable. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**KING.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 3/60 zero-volume sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 18,358; NOK 100k / 500k orders = 544.72% / 2723.58% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**INSTA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 498,540; NOK 100k / 500k orders = 20.06% / 100.29% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**KLDVK.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 4/60 zero-volume sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 16,013; NOK 100k / 500k orders = 624.51% / 3122.54% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**KING.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 3/60 zero-volume sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 16,462; NOK 100k / 500k orders = 607.44% / 3037.21% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**OTOVO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 207,182; NOK 100k / 500k orders = 48.27% / 241.33% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**KLDVK.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 4/60 zero-volume sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 16,013; NOK 100k / 500k orders = 624.51% / 3122.54% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
-
-**LOKO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,859,254; NOK 100k / 500k orders = 5.38% / 26.89% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
-
-**NISB.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 29/60 zero-volume sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 52; NOK 100k / 500k orders = 190476.19% / 952380.95% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
-
-**OTOVO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 194,889; NOK 100k / 500k orders = 51.31% / 256.56% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**STRO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 500,636; NOK 100k / 500k orders = 19.97% / 99.87% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 
 ## SELL-watch — reduction/exit review, not short (alphabetical)
 
 | Missing setup conditions (not ranked) | Ticker | Close | RSI14 | ΔRSI | MACD | SMA% | ADX | Sec. |
 |:-------|:------|-----:|-----:|-----:|:----:|:----:|:---:|:----|
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | AFG.OL | 219.50 | 78.93 | +0.53 | 0.56 ❌ | 10.66 ❌ | 38 🟢 | RSI6 82 ⚪ · MFI 81 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | ARR.OL | 5.78 | 65.67 | +0.43 | 0.09 ❌ | 11.70 ❌ | 30 🟢 | RSI6 77 ⚪ · MFI 83 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | ATEA.OL | 183.60 | 74.10 | +1.19 | 1.39 ❌ | 10.36 ❌ | 30 🟢 | RSI6 83 ⚪ · MFI 77 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | AZT.OL | 25.50 | 69.13 | +2.20 | 0.24 ❌ | 18.65 ❌ | 38 🟢 | RSI6 76 ⚪ · MFI 89 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | BORR.OL | 48.57 | 68.04 | +4.68 | 0.41 ❌ | 24.11 ❌ | 31 🟢 | RSI6 75 ⚪ · MFI 61 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | ENDUR.OL | 159.60 | 81.83 | +4.51 | 0.49 ❌ | 18.57 ❌ | 48 🟢 | RSI6 95 ⚪ · MFI 94 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | GOD.OL | 16.75 | 69.78 | +4.21 | 0.11 ❌ | 11.93 ❌ | 24 ⚪ | RSI6 80 ⚪ · MFI 72 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | HUNT.OL | 29.30 | 75.90 | +2.94 | 0.52 ❌ | 50.91 ❌ | 29 🟢 | RSI6 85 ⚪ · MFI 73 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | IDEX.OL | 14.00 | 68.50 | +2.09 | 0.06 ❌ | 48.22 ❌ | 33 🟢 | RSI6 73 ⚪ · MFI 37 ⚪ |
-| RSI >=65 met; Needs down-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | JACK.OL | 6.29 | 67.27 | +0.00 | -0.01 ◻️ | 4.19 ❌ | 27 🟢 | RSI6 75 ⚪ · MFI 52 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | MDATA.OL | 16.00 | 65.84 | +5.87 | 0.14 ❌ | 15.06 ❌ | 27 🟢 | RSI6 72 ⚪ · MFI 83 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | PEXIP.OL | 82.70 | 69.61 | +2.00 | 0.63 ❌ | 11.92 ❌ | 18 ⚠️ | RSI6 79 ⚪ · MFI 78 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | SMOP.OL | 65.60 | 69.61 | +4.22 | 0.50 ❌ | 20.77 ❌ | 22 ⚪ | RSI6 82 ⚪ · MFI 81 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | SNTIA.OL | 101.40 | 66.68 | +2.20 | -0.22 ✅ | 12.38 ❌ | 42 🟢 | RSI6 67 ⚪ · MFI 82 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | VVL.OL | 448.00 | 67.33 | +2.02 | 1.13 ❌ | 3.91 ❌ | 12 ⚠️ | RSI6 85 ⚪ · MFI 99 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | XPLRA.OL | 27.90 | 67.71 | +1.59 | 0.35 ❌ | 17.28 ❌ | 29 🟢 | RSI6 78 ⚪ · MFI 81 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | ZAP.OL | 71.60 | 73.81 | +2.51 | 0.95 ❌ | 19.68 ❌ | 29 🟢 | RSI6 85 ⚪ · MFI 91 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | AFG.OL | 222.50 | 81.79 | +2.86 | 0.55 ❌ | 11.72 ❌ | 39 🟢 | RSI6 88 ⚪ · MFI 81 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | APR.OL | 42.30 | 65.91 | +3.43 | 0.37 ❌ | 18.06 ❌ | 29 🟢 | RSI6 76 ⚪ · MFI 76 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | ARR.OL | 5.86 | 67.42 | +1.75 | 0.08 ❌ | 13.03 ❌ | 31 🟢 | RSI6 81 ⚪ · MFI 83 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | AUTO.OL | 17.39 | 65.09 | +0.15 | 0.14 ❌ | 11.84 ❌ | 21 ⚪ | RSI6 74 ⚪ · MFI 59 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | CLOUD.OL | 13.54 | 71.27 | +9.74 | 0.05 ❌ | 6.88 ❌ | 19 ⚠️ | RSI6 89 ⚪ · MFI 88 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | EAM.OL | 0.68 | 67.59 | +15.81 | 0.01 ◻️ | 7.31 ❌ | 8 ⚠️ | RSI6 86 ⚪ · MFI 54 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | ENDUR.OL | 163.00 | 84.13 | +2.31 | 0.79 ❌ | 20.33 ❌ | 50 🟢 | RSI6 96 ⚪ · MFI 96 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | HAVI.OL | 0.90 | 65.40 | +2.07 | 0.03 ◻️ | 10.10 ❌ | 32 🟢 | RSI6 84 ⚪ · MFI 93 ⚪ |
+| RSI >=65 met; Needs down-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | IDEX.OL | 14.00 | 68.50 | +0.00 | 0.08 ❌ | 46.27 ❌ | 33 🟢 | RSI6 73 ⚪ · MFI 37 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | NKR.OL | 22.50 | 66.89 | +4.32 | -0.16 ✅ | 18.21 ❌ | 49 🟢 | RSI6 59 ⚪ · MFI 65 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | PLGC.OL | 17.20 | 73.41 | +31.60 | -0.01 ◻️ | 10.48 ❌ | 38 🟢 | RSI6 82 ⚪ · MFI 98 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | SMOP.OL | 66.20 | 70.51 | +0.89 | 0.61 ❌ | 21.21 ❌ | 24 ⚪ | RSI6 84 ⚪ · MFI 80 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | SNTIA.OL | 103.60 | 70.94 | +4.26 | -0.10 ✅ | 14.25 ❌ | 42 🟢 | RSI6 77 ⚪ · MFI 79 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | SUBC.OL | 384.40 | 65.40 | +0.67 | -0.24 ✅ | 13.18 ❌ | 34 🟢 | RSI6 66 ⚪ · MFI 82 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | VVL.OL | 460.00 | 76.25 | +8.93 | 1.86 ❌ | 6.47 ❌ | 13 ⚠️ | RSI6 94 ⚪ · MFI 99 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | XPLRA.OL | 29.10 | 71.96 | +4.25 | 0.40 ❌ | 21.70 ❌ | 30 🟢 | RSI6 85 ⚪ · MFI 83 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | ZAP.OL | 74.40 | 77.32 | +3.51 | 1.10 ❌ | 23.81 ❌ | 32 🟢 | RSI6 89 ⚪ · MFI 92 ⚪ |
 
-**AFG.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 11,559,018; NOK 100k / 500k orders = 0.87% / 4.33% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**AFG.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 12,517,314; NOK 100k / 500k orders = 0.80% / 3.99% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**ARR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,577,740; NOK 100k / 500k orders = 6.34% / 31.69% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**APR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 2,325,359; NOK 100k / 500k orders = 4.30% / 21.50% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**ATEA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 13,401,311; NOK 100k / 500k orders = 0.75% / 3.73% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**ARR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,503,584; NOK 100k / 500k orders = 6.65% / 33.25% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**AZT.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,495,016; NOK 100k / 500k orders = 6.69% / 33.44% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**AUTO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 67,784,731; NOK 100k / 500k orders = 0.15% / 0.74% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**BORR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 14,458,864; NOK 100k / 500k orders = 0.69% / 3.46% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**CLOUD.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 3,019,088; NOK 100k / 500k orders = 3.31% / 16.56% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**ENDUR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 12,595,192; NOK 100k / 500k orders = 0.79% / 3.97% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**EAM.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 439,040; NOK 100k / 500k orders = 22.78% / 113.88% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**GOD.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 1,822,524; NOK 100k / 500k orders = 5.49% / 27.43% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**ENDUR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 12,595,192; NOK 100k / 500k orders = 0.79% / 3.97% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**HUNT.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 108,012,288; NOK 100k / 500k orders = 0.09% / 0.46% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**HAVI.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 132,099; NOK 100k / 500k orders = 75.70% / 378.50% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**IDEX.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 5,227,890; NOK 100k / 500k orders = 1.91% / 9.56% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**IDEX.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 5,227,890; NOK 100k / 500k orders = 1.91% / 9.56% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**JACK.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 5/60 zero-volume sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 2,700,795; NOK 100k / 500k orders = 3.70% / 18.51% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**NKR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 4,175,704; NOK 100k / 500k orders = 2.39% / 11.97% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**MDATA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 2,106,945; NOK 100k / 500k orders = 4.75% / 23.73% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**PLGC.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 34/60 zero-volume sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 3,420; NOK 100k / 500k orders = 2923.98% / 14619.88% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**PEXIP.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 14,889,955; NOK 100k / 500k orders = 0.67% / 3.36% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**SMOP.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 18,530,560; NOK 100k / 500k orders = 0.54% / 2.70% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**SMOP.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 20,107,736; NOK 100k / 500k orders = 0.50% / 2.49% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**SNTIA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 15,784,160; NOK 100k / 500k orders = 0.63% / 3.17% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**SNTIA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 14,029,042; NOK 100k / 500k orders = 0.71% / 3.56% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**SUBC.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 106,425,887; NOK 100k / 500k orders = 0.09% / 0.47% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**VVL.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 3/60 zero-volume sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 22,807; NOK 100k / 500k orders = 438.46% / 2192.31% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**VVL.OL**: KE suitability: Ineligible under daily-trading requirement: vendor reports 3/60 zero-volume sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 22,807; NOK 100k / 500k orders = 438.46% / 2192.31% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**XPLRA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 2,370,058; NOK 100k / 500k orders = 4.22% / 21.10% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**XPLRA.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 2,370,058; NOK 100k / 500k orders = 4.22% / 21.10% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**ZAP.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-25 to 2026-12-17, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 30,763,633; NOK 100k / 500k orders = 0.33% / 1.63% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**ZAP.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-28 to 2026-12-18, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 30,763,633; NOK 100k / 500k orders = 0.33% / 1.63% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 
 ## Aksjer uten nødvendige data
@@ -190,40 +166,81 @@ Disse aksjene er ikke med i signallistene. Manglende data betyr ikke at en aksje
 
 | Aksje | Datastatus | Observasjonsdato | Årsak |
 |---|---|---|---|
+| ADS.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| AFK.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| AGLX.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | AHTS.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-29 |
-| AJAXR.OL | invalid | 2026-12-17 | insufficient_indicator_warmup |
-| AKVA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16,2026-12-17 |
+| AJAXR.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| AKSO.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| AKVA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-16,2026-12-17,2026-12-18 |
+| ATEA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | BINT.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-10 |
-| BWLPG.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-11 |
+| BMA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| BNOR.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| BONHR.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| BOUV.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| BSP.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| BWLPG.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | BWO.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-21,2026-08-27,2026-11-30 |
-| CADLR.OL | invalid | — | error: HistoryUnavailable: no_completed_session_bars |
-| CDLR.OL | invalid | — | error: HistoryUnavailable: no_completed_session_bars |
+| CADLR.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc: 32 sessions; retry budget exceeded |
+| CAPSL.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| CDLR.OL | invalid | 2026-12-18 | insufficient_indicator_warmup |
 | CMBTO.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-14,2026-06-02,2026-10-15,2026-12-08 |
 | COSH.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-11-25 |
-| CTUS.OL | invalid | 2026-12-17 | insufficient_indicator_warmup |
+| CTUS.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| CYVIZ.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | DDRIL.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-07 |
+| DELIA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | FRO.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-11,2026-09-17,2026-12-08 |
 | GKP.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-09,2026-09-10 |
+| GOD.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | GOLDR.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-11 |
+| GYL.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | HAFNI.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-03,2026-09-07 |
-| HEDER.OL | invalid | 2026-12-17 | insufficient_indicator_warmup |
-| HSHP.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-17,2026-05-18,2026-06-19,2026-07-17,2026-08-20,2026-09-17,2026-10-16,2026-11-20 |
+| HEDER.OL | invalid | 2026-12-18 | insufficient_indicator_warmup |
+| HSHP.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-17,2026-05-18,2026-06-19,2026-07-17,2026-08-20,2026-09-17,2026-10-16,2026-11-20,2026-12-18 |
+| HSPG.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| INIFY.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | IWS.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-04-30 |
+| JACK.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | JAREN.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-09-10 |
 | JIN.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-28 |
 | KCC.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-11-02 |
+| KID.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| KOMPL.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| KRAB.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| MORLD.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | MPCES.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-09-10 |
+| MULTI.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | MVW.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28 |
-| NGS.OL | invalid | 2026-12-17 | insufficient_indicator_warmup |
+| NAVA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| NGS.OL | invalid | 2026-12-18 | insufficient_indicator_warmup |
+| NISB.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| NOAP.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| NOM.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | OCEAN.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28 |
-| OET.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-27,2026-08-13,2026-11-20 |
-| OMC.OL | invalid | 2026-12-17 | insufficient_indicator_warmup |
+| ODL.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| OET.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| OMC.OL | invalid | 2026-12-18 | insufficient_indicator_warmup |
+| OUTLT.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | POL.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28 |
+| PROT.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | PROXI.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-03 |
 | PUBLI.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-29,2026-09-29 |
+| PYRUM.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| QEC.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| ROM.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| ROMER.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| SB68.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | SNI.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-21,2026-11-24 |
+| SOMA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| STST.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | SWON.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-27 |
+| TGS.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| TRSB.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
+| VEI.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 | WAWI.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-08-26 |
+| WWIB.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18 |
 
 
 ---
