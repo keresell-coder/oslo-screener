@@ -22,7 +22,7 @@
 <main>
   <h1>Oslo Screener</h1>
   <p>Daily technical research candidates from completed Oslo market sessions.</p>
-  <!-- snapshot_id=ead3c28d65894f239eb85dfbc015511a -->
+  <!-- snapshot_id=63aa268d94c94f7e8de221f95acc76e1 -->
   <section id="health-panel" class="status" data-status="unavailable" aria-live="polite">
     <strong id="health-status">Not verified</strong>
     <p id="health-reason">Checking the published source health. Do not treat this snapshot as current until verification succeeds.</p>
@@ -30,10 +30,10 @@
   <dl>
     <dt>Latest usable market observation</dt><dd id="observation">2026-12-18</dd>
     <dt>Expected completed session at generation</dt><dd id="expected-session">2026-12-18</dd>
-    <dt>Snapshot generated</dt><dd>2026-12-18T23:14:19Z</dd>
-    <dt>Coverage at publication</dt><dd id="coverage">214 / 289 current · 0 stale · 0 missing · 75 invalid</dd>
+    <dt>Snapshot generated</dt><dd>2026-12-19T02:44:47Z</dd>
+    <dt>Coverage at publication</dt><dd id="coverage">216 / 289 current · 0 stale · 0 missing · 73 invalid</dd>
     <dt>Validity deadline</dt><dd id="valid-until">2026-12-21T16:45:00+01:00</dd>
-    <dt>Snapshot ID</dt><dd>ead3c28d65894f239eb85dfbc015511a</dd>
+    <dt>Snapshot ID</dt><dd>63aa268d94c94f7e8de221f95acc76e1</dd>
   </dl>
   
   <p class="status" id="coverage-policy">The overall percentage requirement is temporarily suspended. Only stocks passing the individual data checks can produce signals.</p>
@@ -44,7 +44,7 @@
     <li><a href="health.json">Inspect observation dates, excluded rows and file checksums</a></li>
   </ul>
   <section aria-labelledby="excluded-heading">
-    <h2 id="excluded-heading">Stocks without required data (75)</h2>
+    <h2 id="excluded-heading">Stocks without required data (73)</h2>
     <p>These stocks are excluded from signal lists. Missing data does not establish delisting.</p>
     
     <div class="table-scroll"><table>
@@ -92,7 +92,7 @@
       
       <tr><td>COSH.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-11-25</td></tr>
       
-      <tr><td>CTUS.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18</td></tr>
+      <tr><td>CTUS.OL</td><td>invalid</td><td>2026-12-18</td><td>insufficient_indicator_warmup</td></tr>
       
       <tr><td>CYVIZ.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18</td></tr>
       
@@ -126,7 +126,7 @@
       
       <tr><td>JAREN.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-09-10</td></tr>
       
-      <tr><td>JIN.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-28</td></tr>
+      <tr><td>JIN.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18</td></tr>
       
       <tr><td>KCC.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-11-02</td></tr>
       
@@ -162,8 +162,6 @@
       
       <tr><td>OMC.OL</td><td>invalid</td><td>2026-12-18</td><td>insufficient_indicator_warmup</td></tr>
       
-      <tr><td>OUTLT.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18</td></tr>
-      
       <tr><td>POL.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28</td></tr>
       
       <tr><td>PROT.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18</td></tr>
@@ -186,8 +184,6 @@
       
       <tr><td>SOMA.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18</td></tr>
       
-      <tr><td>STST.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18</td></tr>
-      
       <tr><td>SWON.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-27</td></tr>
       
       <tr><td>TGS.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-18</td></tr>
@@ -209,7 +205,7 @@
 <script>
 (() => {
   "use strict";
-  const snapshotId = "ead3c28d65894f239eb85dfbc015511a";
+  const snapshotId = "63aa268d94c94f7e8de221f95acc76e1";
   const schema = "oslo_screener.health.v1";
   const byId = (id) => document.getElementById(id);
   const labels = {current: "Source checks passed", degraded: "Limited coverage", blocked: "Checks blocked", unavailable: "Not verified"};
