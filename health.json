@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "8b113e30c60a4b17b8a956c4167f36e3",
-  "generated_at": "2026-12-22T04:18:35Z",
-  "evaluated_at": "2026-12-22T04:18:35.237267+00:00",
+  "snapshot_id": "28dc01b692644a678466106d6c580b30",
+  "generated_at": "2026-12-22T10:47:32Z",
+  "evaluated_at": "2026-12-22T10:47:32.906014+00:00",
   "market_data_as_of": "2026-12-21",
   "expected_session": "2026-12-21",
   "valid_until": "2026-12-22T16:45:00+01:00",
@@ -13,13 +13,13 @@
   "coverage": {
     "universe_count": 287,
     "received_count": 287,
-    "current": 228,
+    "current": 254,
     "stale": 0,
     "missing": 0,
-    "invalid": 59,
-    "current_ratio": 0.794425087108014,
+    "invalid": 33,
+    "current_ratio": 0.8850174216027874,
     "min_current_ratio": 0.003484320557491289,
-    "actionable_count": 228
+    "actionable_count": 254
   },
   "eligible_tickers": [
     "LOKO.OL",
@@ -31,19 +31,24 @@
     "STST.OL",
     "PLGC.OL",
     "WWIB.OL",
+    "ATEA.OL",
     "ENDUR.OL",
     "GIGA.OL",
     "KLDVK.OL",
     "BARRA.OL",
     "5PG.OL",
     "DELIA.OL",
+    "OTOVO.OL",
     "AFISH.OL",
     "CYVIZ.OL",
     "HBC.OL",
+    "HSPG.OL",
     "IOX.OL",
     "CAVEN.OL",
+    "HDLY.OL",
     "NBX.OL",
     "HPUR.OL",
+    "NISB.OL",
     "VOW.OL",
     "BORR.OL",
     "ODFB.OL",
@@ -59,6 +64,7 @@
     "SOMA.OL",
     "VEI.OL",
     "NSKOG.OL",
+    "GENT.OL",
     "SMOP.OL",
     "SNTIA.OL",
     "EAM.OL",
@@ -74,11 +80,14 @@
     "BAKKA.OL",
     "TINDE.OL",
     "NOHAL.OL",
+    "PYRUM.OL",
     "HKY.OL",
     "LINK.OL",
     "QGAS.OL",
     "VOIM.OL",
+    "BSP.OL",
     "GSF.OL",
+    "AIX.OL",
     "QEC.OL",
     "MOWI.OL",
     "SALM.OL",
@@ -86,6 +95,7 @@
     "SB1NO.OL",
     "DNB.OL",
     "NEL.OL",
+    "ADS.OL",
     "AGLX.OL",
     "GEM.OL",
     "B2I.OL",
@@ -110,9 +120,11 @@
     "VAR.OL",
     "SPOL.OL",
     "AKER.OL",
+    "REACH.OL",
     "HELG.OL",
     "EPR.OL",
     "EQVA.OL",
+    "NORDH.OL",
     "SALME.OL",
     "ZLNA.OL",
     "SOFTX.OL",
@@ -120,14 +132,18 @@
     "BNOR.OL",
     "PNOR.OL",
     "NORTH.OL",
+    "ISLAX.OL",
     "SCANA.OL",
+    "SAGA.OL",
     "ARCH.OL",
     "NCOD.OL",
     "OTEC.OL",
     "SBO.OL",
     "NOAP.OL",
     "PPG.OL",
+    "INIFY.OL",
     "ABS.OL",
+    "SB68.OL",
     "AKRBP.OL",
     "NAVA.OL",
     "PLCAN.OL",
@@ -157,10 +173,14 @@
     "NOL.OL",
     "KOMPL.OL",
     "ACR.OL",
+    "ROM.OL",
     "AURG.OL",
     "ININ.OL",
     "ABTEC.OL",
+    "LUMI.OL",
+    "HAUTO.OL",
     "AUSS.OL",
+    "DSRT.OL",
     "ROGS.OL",
     "SPOG.OL",
     "PARB.OL",
@@ -183,14 +203,17 @@
     "OSUN.OL",
     "ENSU.OL",
     "PLT.OL",
+    "XPLRA.OL",
     "YAR.OL",
     "KID.OL",
     "GRONG.OL",
     "SCATC.OL",
     "BONHR.OL",
     "MAS.OL",
+    "SOAG.OL",
     "PHO.OL",
     "BIEN.OL",
+    "PSE.OL",
     "BMA.OL",
     "NONG.OL",
     "VLCC.OL",
@@ -200,6 +223,7 @@
     "CAMBI.OL",
     "OMDA.OL",
     "AKOBO.OL",
+    "GYL.OL",
     "TEKNA.OL",
     "VEND.OL",
     "NYKD.OL",
@@ -212,6 +236,8 @@
     "HAV.OL",
     "TEL.OL",
     "PRS.OL",
+    "FFSB.OL",
+    "DNO.OL",
     "NTG.OL",
     "ENH.OL",
     "AZT.OL",
@@ -253,22 +279,10 @@
   ],
   "excluded": [
     {
-      "ticker": "ADS.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
       "ticker": "AHTS.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-29"
-    },
-    {
-      "ticker": "AIX.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
     },
     {
       "ticker": "AJAXR.OL",
@@ -277,22 +291,10 @@
       "reason": "insufficient_indicator_warmup"
     },
     {
-      "ticker": "ATEA.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
       "ticker": "BINT.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-10"
-    },
-    {
-      "ticker": "BSP.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
     },
     {
       "ticker": "BWLPG.OL",
@@ -337,34 +339,10 @@
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-07"
     },
     {
-      "ticker": "DNO.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
-      "ticker": "DSRT.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
-      "ticker": "FFSB.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
       "ticker": "FRO.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-11,2026-09-17,2026-12-08"
-    },
-    {
-      "ticker": "GENT.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
     },
     {
       "ticker": "GKP.OL",
@@ -379,28 +357,10 @@
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-11"
     },
     {
-      "ticker": "GYL.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
       "ticker": "HAFNI.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-03,2026-09-07"
-    },
-    {
-      "ticker": "HAUTO.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
-      "ticker": "HDLY.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
     },
     {
       "ticker": "HEDER.OL",
@@ -415,28 +375,10 @@
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-17,2026-05-18,2026-06-19,2026-07-17,2026-08-20,2026-09-17,2026-10-16,2026-11-20,2026-12-18"
     },
     {
-      "ticker": "HSPG.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
-      "ticker": "INIFY.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
-      "ticker": "ISLAX.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
       "ticker": "IWS.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-04-30,2026-12-21"
+      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-04-30"
     },
     {
       "ticker": "JACK.OL",
@@ -463,12 +405,6 @@
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-11-02"
     },
     {
-      "ticker": "LUMI.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
       "ticker": "MPCES.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -485,18 +421,6 @@
       "market_data_as_of": "2026-12-21",
       "data_status": "invalid",
       "reason": "insufficient_indicator_warmup"
-    },
-    {
-      "ticker": "NISB.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
-      "ticker": "NORDH.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
     },
     {
       "ticker": "OCEAN.OL",
@@ -517,12 +441,6 @@
       "reason": "insufficient_indicator_warmup"
     },
     {
-      "ticker": "OTOVO.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
       "ticker": "POL.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -535,58 +453,16 @@
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-03"
     },
     {
-      "ticker": "PSE.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
       "ticker": "PUBLI.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-29,2026-09-29"
     },
     {
-      "ticker": "PYRUM.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
-      "ticker": "REACH.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
-      "ticker": "ROM.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
-      "ticker": "SAGA.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
-      "ticker": "SB68.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
-    },
-    {
       "ticker": "SNI.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-21,2026-11-24"
-    },
-    {
-      "ticker": "SOAG.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
     },
     {
       "ticker": "SWON.OL",
@@ -599,39 +475,33 @@
       "market_data_as_of": null,
       "data_status": "invalid",
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-08-26"
-    },
-    {
-      "ticker": "XPLRA.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-21"
     }
   ],
   "observation_dates": {
-    "2026-12-21": 234
+    "2026-12-21": 260
   },
   "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
   "artifacts": {
-    "latest.csv": "faf7af03d0ec3898ff1120903d7d37283fd27644616c340a7ef9301d42e3d9d5",
-    "report_2026-12-22T041835Z.csv": "7ea90e838e33296a61cdb1abd572a5161b8fb628ba5a7585a8df85f735c943cb",
-    "buy.csv": "6f672a928b24eab27c500c3c8af361ef2bea66fed4c7c66e0060f3fc5e5b098e",
-    "sell.csv": "08aa49e68d04ed4a287437971b1db06f8069d401e679d7a0abb1f80c2cb1a399",
-    "watch_buy.csv": "759032825515158afd89ee488afd0f6c0d30d5df8cadda5d70542a581492e4ea",
-    "watch_sell.csv": "fdb510db61f83905bd1e1b71a6c08161b7720af82ce69b5e8aba917a91cc69ae",
-    "signals_only.csv": "321b700eff0090c9b4cda91993e830593ff8a0ed004880344f6db8e46a826274",
-    "summaries/daily_2026-12-21.md": "70a784f97912d8acd144ecf7562600c4e896c721b7ea2e3782be9bf6bfd140bc",
-    "summaries/latest.md": "70a784f97912d8acd144ecf7562600c4e896c721b7ea2e3782be9bf6bfd140bc",
-    "index.html": "413f1cfa84ea6dd63f1f5a6578de357086dc3c7cb2f40a757031e067a13d7ad3",
+    "latest.csv": "f17232ada189869d667fc093dbf334613c8b0726022d4014888c6ec40adfe5cc",
+    "report_2026-12-22T104732Z.csv": "41a86997cc3b6681c240d3fad64039e7f6309787bbda8cf16cb7b73b228055a9",
+    "buy.csv": "f3e09bb6091f59f6c9753aa32645485ad262265675dab1bf69d5f56ee98e8a10",
+    "sell.csv": "e8f0247f2612c34af402424d522b8a471f161a5efdd4c4f1ac0bdaaef03b8e29",
+    "watch_buy.csv": "30eaf1956b18b3a2a1ab9b85672cda9ab01c205656e802cf69389497ac065d22",
+    "watch_sell.csv": "2609127cf83862fe4613d02bf426ecf5e8adf200328aad2d4b31ec26bd518b79",
+    "signals_only.csv": "24139297199fd5fecf4e66b659448291d46e2dc902ac31ece2f7a88930ad8f06",
+    "summaries/daily_2026-12-21.md": "e0f1857e8c5b1420affdea41a412b0b3c19414d3b1536adf398c356ecd5c8602",
+    "summaries/latest.md": "e0f1857e8c5b1420affdea41a412b0b3c19414d3b1536adf398c356ecd5c8602",
+    "index.html": "86752a085a4b70db7ed0963c0c2bd9da675dfc8a2fabf9e211557a9cdbd45ce0",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "signal_counts": {
     "BUY": 4,
-    "SELL": 6,
-    "BUY-watch": 13,
-    "SELL-watch": 23,
-    "NEUTRAL": 182,
-    "WITHHELD": 59
+    "SELL": 7,
+    "BUY-watch": 17,
+    "SELL-watch": 24,
+    "NEUTRAL": 202,
+    "WITHHELD": 33
   },
   "source": "Yahoo Finance adjusted daily OHLC via yfinance"
 }
