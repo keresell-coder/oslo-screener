@@ -2,13 +2,13 @@
 
 Research-only rebound setups. SELL denotes an existing-holder reduction/exit review, never a short instruction. Fixed stop distances and position percentages are legacy heuristics, not executable stops, recommended allocations or loss budgets. Separate KE activity/capacity evidence follows each list. Execution suitability remains unverified; no new liquidity cutoff is introduced.
 
-<!-- snapshot_id=0c7d38afc9cd40eda6d8fd4094fbd24f -->
+<!-- snapshot_id=8b113e30c60a4b17b8a956c4167f36e3 -->
 
 **Forventet avsluttet handelssesjon:** 21.12.2026
 
 **Datastatus:** DEGRADED · 228/287 aktuelle rader
 
-**Generert:** 2026-12-22T02:02:26Z · snapshot 0c7d38afc9cd40eda6d8fd4094fbd24f
+**Generert:** 2026-12-22T04:18:35Z · snapshot 8b113e30c60a4b17b8a956c4167f36e3
 
 
 **Samlet prosentkrav er midlertidig suspendert. Bare aksjer med aktuelle, gyldige data kan gi signaler.**
@@ -127,7 +127,7 @@ ENDUR.OL kvalifiserte via gatekeeper (RSI≥65 & ned-dag). ADX≥25 (🟢).
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | DFENS.OL | 18.05 | 80.89 | +4.45 | 0.38 ❌ | 35.02 ❌ | 33 🟢 | RSI6 87 ⚪ · MFI 88 ⚪ |
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | DOFG.OL | 148.10 | 67.64 | +3.36 | -0.07 ✅ | 12.57 ❌ | 21 ⚪ | RSI6 74 ⚪ · MFI 69 ⚪ |
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | EAM.OL | 0.71 | 72.76 | +5.18 | 0.01 ◻️ | 11.63 ❌ | 11 ⚠️ | RSI6 90 ⚪ · MFI 70 ⚪ |
-| RSI >=65 met; Needs down-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | GOD.OL | 17.40 | 74.61 | +0.00 | 0.16 ❌ | 15.69 ❌ | 28 🟢 | RSI6 87 ⚪ · MFI 72 ⚪ |
+| RSI >=65 met; Needs down-close (current flat); SMA50/MACD are confirmations only, not missing hard gates | GOD.OL | 17.40 | 74.61 | -0.00 | 0.16 ❌ | 15.69 ❌ | 28 🟢 | RSI6 87 ⚪ · MFI 72 ⚪ |
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | MORLD.OL | 30.70 | 67.06 | +2.34 | -0.13 ✅ | 15.43 ❌ | 36 🟢 | RSI6 67 ⚪ · MFI 53 ⚪ |
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | NAS.OL | 14.15 | 65.68 | +0.99 | 0.02 ◻️ | 11.22 ❌ | 39 🟢 | RSI6 64 ⚪ · MFI 69 ⚪ |
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | NKR.OL | 22.60 | 67.70 | +0.80 | -0.16 ✅ | 17.96 ❌ | 48 🟢 | RSI6 61 ⚪ · MFI 70 ⚪ |
