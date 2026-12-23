@@ -2,13 +2,13 @@
 
 Research-only rebound setups. SELL denotes an existing-holder reduction/exit review, never a short instruction. Fixed stop distances and position percentages are legacy heuristics, not executable stops, recommended allocations or loss budgets. Separate KE activity/capacity evidence follows each list. Execution suitability remains unverified; no new liquidity cutoff is introduced.
 
-<!-- snapshot_id=51544cd91ef848baaf47a15845253314 -->
+<!-- snapshot_id=0fb63192ef2f45c886085e25bed80104 -->
 
 **Forventet avsluttet handelssesjon:** 22.12.2026
 
 **Datastatus:** DEGRADED · 223/287 aktuelle rader
 
-**Generert:** 2026-12-23T00:09:37Z · snapshot 51544cd91ef848baaf47a15845253314
+**Generert:** 2026-12-23T03:46:15Z · snapshot 0fb63192ef2f45c886085e25bed80104
 
 
 **Samlet prosentkrav er midlertidig suspendert. Bare aksjer med aktuelle, gyldige data kan gi signaler.**
@@ -24,7 +24,7 @@ Research-only rebound setups. SELL denotes an existing-holder reduction/exit rev
 |---:|:------|-----:|-----:|-----:|:----:|:----:|:---:|:----|
 | 2 | CYVIZ.OL | 11.50 | 30.49 | +0.60 | 0.29 ✅ | -34.07 ❌ | 41 🟢 | RSI6 36 ⚪ · MFI 15 🔴 |
 | 1 | KLDVK.OL | 1.04 | 22.69 | +0.54 | -0.01 ◻️ | -57.90 ❌ | 39 🟢 | RSI6 11 ⚠️ · MFI 3 🔴 |
-| 1 | AFISH.OL | 19.00 | 34.65 | +4.94 | -0.25 ❌ | -14.04 ❌ | 29 🟢 | RSI6 27 ⚪ · MFI 50 ⚪ |
+| 1 | AFISH.OL | 19.00 | 34.65 | +4.94 | -0.25 ❌ | -14.04 ❌ | 29 🟢 | RSI6 27 ⚪ · MFI 49 ⚪ |
 | 0 | HSPG.OL | 114.00 | 34.70 | +4.29 | -0.50 ❌ | -6.96 ❌ | 24 ⚪ | RSI6 37 ⚪ · MFI 82 🟢 |
 | 0 | CAVEN.OL | 3.40 | 34.40 | +3.67 | -0.03 ◻️ | -23.39 ❌ | 24 ⚪ | RSI6 34 ⚪ · MFI 29 🔴 |
 | 0 | NBX.OL | 0.40 | 33.03 | +1.11 | -0.00 ◻️ | -16.92 ❌ | 9 ⚠️ | RSI6 22 ⚪ · MFI 29 🔴 |
@@ -122,7 +122,7 @@ ENDUR.OL kvalifiserte via gatekeeper (RSI≥65 & ned-dag). ADX≥25 (🟢).
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | ATEA.OL | 188.00 | 76.60 | +1.85 | 1.51 ❌ | 11.91 ❌ | 35 🟢 | RSI6 84 ⚪ · MFI 92 ⚪ |
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | BOHUS.OL | 43.50 | 66.48 | +2.67 | 0.07 ❌ | 6.46 ❌ | 17 ⚠️ | RSI6 76 ⚪ · MFI 49 ⚪ |
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | BORR.OL | 50.00 | 67.59 | +2.53 | 0.44 ❌ | 27.42 ❌ | 35 🟢 | RSI6 73 ⚪ · MFI 61 ⚪ |
-| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | BOUV.OL | 55.50 | 70.30 | +4.89 | 0.33 ❌ | 9.33 ❌ | 16 ⚠️ | RSI6 84 ⚪ · MFI 83 ⚪ |
+| RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | BOUV.OL | 55.50 | 70.30 | +4.89 | 0.33 ❌ | 9.33 ❌ | 16 ⚠️ | RSI6 84 ⚪ · MFI 82 ⚪ |
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | BRG.OL | 162.40 | 67.36 | +4.50 | 0.71 ❌ | 6.04 ❌ | 29 🟢 | RSI6 80 ⚪ · MFI 80 ⚪ |
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | DOFG.OL | 150.60 | 70.24 | +2.60 | 0.25 ❌ | 14.11 ❌ | 22 ⚪ | RSI6 78 ⚪ · MFI 69 ⚪ |
 | RSI >=65 met; Needs down-close (current up); SMA50/MACD are confirmations only, not missing hard gates | EIOF.OL | 18.55 | 66.34 | +1.88 | 0.06 ❌ | 7.77 ❌ | 45 🟢 | RSI6 74 ⚪ · MFI 87 ⚪ |
@@ -183,11 +183,11 @@ ENDUR.OL kvalifiserte via gatekeeper (RSI≥65 & ned-dag). ADX≥25 (🟢).
 
 **NKR.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-30 to 2026-12-22, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 4,011,233; NOK 100k / 500k orders = 2.49% / 12.46% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**NORCO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-30 to 2026-12-22, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 13,116,056; NOK 100k / 500k orders = 0.76% / 3.81% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**NORCO.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-30 to 2026-12-22, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 13,111,019; NOK 100k / 500k orders = 0.76% / 3.81% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 **ODL.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-30 to 2026-12-22, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 27,007,365; NOK 100k / 500k orders = 0.37% / 1.85% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**PEXIP.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-30 to 2026-12-22, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 12,628,230; NOK 100k / 500k orders = 0.79% / 3.96% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**PEXIP.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-30 to 2026-12-22, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 12,747,504; NOK 100k / 500k orders = 0.78% / 3.92% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 **PRS.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-09-30 to 2026-12-22, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 5,099,350; NOK 100k / 500k orders = 1.96% / 9.81% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
