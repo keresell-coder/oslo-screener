@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "e1815775565d4fc7a460aee7517c316d",
-  "generated_at": "2026-12-29T02:47:48Z",
-  "evaluated_at": "2026-12-29T02:47:48.383848+00:00",
+  "snapshot_id": "40e63cf5186d494f904660bd5619ed59",
+  "generated_at": "2026-12-29T05:04:37Z",
+  "evaluated_at": "2026-12-29T05:04:37.484364+00:00",
   "market_data_as_of": "2026-12-28",
   "expected_session": "2026-12-28",
   "valid_until": "2026-12-29T16:45:00+01:00",
@@ -13,13 +13,13 @@
   "coverage": {
     "universe_count": 286,
     "received_count": 286,
-    "current": 236,
+    "current": 235,
     "stale": 0,
     "missing": 0,
-    "invalid": 50,
-    "current_ratio": 0.8251748251748252,
+    "invalid": 51,
+    "current_ratio": 0.8216783216783217,
     "min_current_ratio": 0.0034965034965034965,
-    "actionable_count": 236
+    "actionable_count": 235
   },
   "eligible_tickers": [
     "GIGA.OL",
@@ -212,7 +212,6 @@
     "ABG.OL",
     "AFK.OL",
     "FFSB.OL",
-    "SALME.OL",
     "VOW.OL",
     "YAR.OL",
     "GENT.OL",
@@ -519,6 +518,12 @@
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28"
     },
     {
+      "ticker": "SALME.OL",
+      "market_data_as_of": null,
+      "data_status": "invalid",
+      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28"
+    },
+    {
       "ticker": "SBNOR.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -540,7 +545,7 @@
       "ticker": "SWON.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28"
+      "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-27"
     },
     {
       "ticker": "TRSB.OL",
@@ -562,21 +567,21 @@
     }
   ],
   "observation_dates": {
-    "2026-12-28": 240
+    "2026-12-28": 239
   },
   "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
   "artifacts": {
-    "latest.csv": "05c7e906e76732584efbfab3b4e8582d0e9796f9e0ccc2ad09f5e33580c1ee14",
-    "report_2026-12-29T024748Z.csv": "459d27801f411520879d265fbd1a679e0b2370e89f505de16e71bcf75ee33a3c",
-    "buy.csv": "a5d7959b35cdfbd345039b8f66a71d8625d8c7e84a00930f731c2d1a42f71a67",
-    "sell.csv": "2fadcc221a22e3f74b2f7101f91cd2f50aee6f0a1bcf2f7589746600ffeab4c3",
-    "watch_buy.csv": "7b9c615e4ee38dacf8ec219039c8639bf3948c190a4615e8064f6695901aa9c5",
-    "watch_sell.csv": "bfdfd3d272f79d2989ee9b6fbc0fe41133d1cae806047dbd95f34223c6a90d04",
-    "signals_only.csv": "962b914160c4cefb1d39e15561361b12b051d7ff41aea01e0dd3b837e712d9d1",
-    "summaries/daily_2026-12-28.md": "2eaad203497a35990b5870267f8d34293226ed43e46cd2d38d981a09501549fc",
-    "summaries/latest.md": "2eaad203497a35990b5870267f8d34293226ed43e46cd2d38d981a09501549fc",
-    "index.html": "752cddaf2616889d0946dd87102cc1c203cd30904545c2920ab6f5591752a6a9",
+    "latest.csv": "24a844f30501cc0841614a72538162b73a4b1d67d8cf45335ac59141e0394ad2",
+    "report_2026-12-29T050437Z.csv": "c036fea6d2d7ccf627d9cb4961155946fbc568e3727571ac6fff0ce588c49528",
+    "buy.csv": "4ccfe3629a9362acf342a715610557cdbdc73693acae1113d2de00189dec9453",
+    "sell.csv": "6ac00155116239b7226222dbd1f44ec3b8aebb944a37e6c547354a13b91c8b63",
+    "watch_buy.csv": "708e1fabc1a086a452e41619e940b27b3f826e791c28ac796ca59de76e0a564d",
+    "watch_sell.csv": "b007391000318cfe35832b1359e5ec5c0963227ce04bb9d99e61b4356be8780f",
+    "signals_only.csv": "9d7242814d18844a76ef16bc16822d286dbbdbce75ffa270d9e298ca7823c088",
+    "summaries/daily_2026-12-28.md": "69240b0f4ec9553bbfe77dd1cbcda2eacfe099312cfc00f3b802a6b2a4078ff8",
+    "summaries/latest.md": "69240b0f4ec9553bbfe77dd1cbcda2eacfe099312cfc00f3b802a6b2a4078ff8",
+    "index.html": "d45f8708782331637013a4985cd3a602470960098ca4c3b678c9f1c1664bead4",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "signal_counts": {
@@ -584,8 +589,8 @@
     "SELL": 10,
     "BUY-watch": 13,
     "SELL-watch": 42,
-    "NEUTRAL": 168,
-    "WITHHELD": 50
+    "NEUTRAL": 167,
+    "WITHHELD": 51
   },
   "source": "Yahoo Finance adjusted daily OHLC via yfinance"
 }
