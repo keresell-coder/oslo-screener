@@ -22,7 +22,7 @@
 <main>
   <h1>Oslo Screener</h1>
   <p>Daily technical research candidates from completed Oslo market sessions.</p>
-  <!-- snapshot_id=40e63cf5186d494f904660bd5619ed59 -->
+  <!-- snapshot_id=b2efd30ca849428990dc7da117e1c765 -->
   <section id="health-panel" class="status" data-status="unavailable" aria-live="polite">
     <strong id="health-status">Not verified</strong>
     <p id="health-reason">Checking the published source health. Do not treat this snapshot as current until verification succeeds.</p>
@@ -30,10 +30,10 @@
   <dl>
     <dt>Latest usable market observation</dt><dd id="observation">2026-12-28</dd>
     <dt>Expected completed session at generation</dt><dd id="expected-session">2026-12-28</dd>
-    <dt>Snapshot generated</dt><dd>2026-12-29T05:04:37Z</dd>
-    <dt>Coverage at publication</dt><dd id="coverage">235 / 286 current · 0 stale · 0 missing · 51 invalid</dd>
+    <dt>Snapshot generated</dt><dd>2026-12-29T11:38:30Z</dd>
+    <dt>Coverage at publication</dt><dd id="coverage">254 / 286 current · 0 stale · 0 missing · 32 invalid</dd>
     <dt>Validity deadline</dt><dd id="valid-until">2026-12-29T16:45:00+01:00</dd>
-    <dt>Snapshot ID</dt><dd>40e63cf5186d494f904660bd5619ed59</dd>
+    <dt>Snapshot ID</dt><dd>b2efd30ca849428990dc7da117e1c765</dd>
   </dl>
   
   <p class="status" id="coverage-policy">The overall percentage requirement is temporarily suspended. Only stocks passing the individual data checks can produce signals.</p>
@@ -44,21 +44,17 @@
     <li><a href="health.json">Inspect observation dates, excluded rows and file checksums</a></li>
   </ul>
   <section aria-labelledby="excluded-heading">
-    <h2 id="excluded-heading">Stocks without required data (51)</h2>
+    <h2 id="excluded-heading">Stocks without required data (32)</h2>
     <p>These stocks are excluded from signal lists. Missing data does not establish delisting.</p>
     
     <div class="table-scroll"><table>
       <thead><tr><th>Stock</th><th>Status</th><th>Observation date</th><th>Reason</th></tr></thead>
       <tbody>
-      <tr><td>ACR.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
       <tr><td>AHTS.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-29</td></tr>
       
-      <tr><td>AJAXR.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
+      <tr><td>AJAXR.OL</td><td>invalid</td><td>2026-12-28</td><td>insufficient_indicator_warmup</td></tr>
       
       <tr><td>BINT.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-10</td></tr>
-      
-      <tr><td>BSP.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
       
       <tr><td>BWLPG.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-11</td></tr>
       
@@ -68,17 +64,11 @@
       
       <tr><td>CMBTO.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-14,2026-06-02,2026-10-15,2026-12-08</td></tr>
       
-      <tr><td>CONTX.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
       <tr><td>COSH.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-11-25</td></tr>
       
-      <tr><td>CTUS.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
-      <tr><td>CYVIZ.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
+      <tr><td>CTUS.OL</td><td>invalid</td><td>2026-12-28</td><td>insufficient_indicator_warmup</td></tr>
       
       <tr><td>DDRIL.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-08-07</td></tr>
-      
-      <tr><td>DELIA.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
       
       <tr><td>FRO.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-11,2026-09-17,2026-12-08</td></tr>
       
@@ -86,15 +76,11 @@
       
       <tr><td>GOLDR.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-11</td></tr>
       
-      <tr><td>GYL.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
       <tr><td>HAFNI.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-03,2026-09-07</td></tr>
       
       <tr><td>HEDER.OL</td><td>invalid</td><td>2026-12-28</td><td>insufficient_indicator_warmup</td></tr>
       
       <tr><td>HSHP.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-17,2026-05-18,2026-06-19,2026-07-17,2026-08-20,2026-09-17,2026-10-16,2026-11-20,2026-12-18</td></tr>
-      
-      <tr><td>HUDL.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
       
       <tr><td>IWS.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-04-30</td></tr>
       
@@ -104,15 +90,9 @@
       
       <tr><td>KCC.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-11-02</td></tr>
       
-      <tr><td>KIT.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
-      <tr><td>MOWI.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
       <tr><td>MPCES.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-09-10</td></tr>
       
       <tr><td>MVW.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-05-28</td></tr>
-      
-      <tr><td>NCOD.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
       
       <tr><td>NGS.OL</td><td>invalid</td><td>2026-12-28</td><td>insufficient_indicator_warmup</td></tr>
       
@@ -128,27 +108,9 @@
       
       <tr><td>PUBLI.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-06-29,2026-09-29</td></tr>
       
-      <tr><td>PYRUM.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
-      <tr><td>REFL.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
-      <tr><td>RING.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
-      <tr><td>ROM.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
-      <tr><td>SALME.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
-      <tr><td>SBNOR.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
       <tr><td>SNI.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-21,2026-11-24</td></tr>
       
-      <tr><td>SPOG.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
       <tr><td>SWON.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-27</td></tr>
-      
-      <tr><td>TRSB.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
-      
-      <tr><td>VISTN.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-28</td></tr>
       
       <tr><td>WAWI.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-08-26</td></tr>
       </tbody>
@@ -161,7 +123,7 @@
 <script>
 (() => {
   "use strict";
-  const snapshotId = "40e63cf5186d494f904660bd5619ed59";
+  const snapshotId = "b2efd30ca849428990dc7da117e1c765";
   const schema = "oslo_screener.health.v1";
   const byId = (id) => document.getElementById(id);
   const labels = {current: "Source checks passed", degraded: "Limited coverage", blocked: "Checks blocked", unavailable: "Not verified"};
