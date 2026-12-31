@@ -1,8 +1,8 @@
 {
   "schema": "oslo_screener.health.v1",
-  "snapshot_id": "e18e7989317d4a5385b7d2b940740d3e",
-  "generated_at": "2026-12-31T00:51:19Z",
-  "evaluated_at": "2026-12-31T00:51:19.889448+00:00",
+  "snapshot_id": "baf16c9813414fd3ace422cbe6d004de",
+  "generated_at": "2026-12-31T04:02:17Z",
+  "evaluated_at": "2026-12-31T04:02:17.670099+00:00",
   "market_data_as_of": "2026-12-30",
   "expected_session": "2026-12-30",
   "valid_until": "2027-01-04T16:45:00+01:00",
@@ -13,13 +13,13 @@
   "coverage": {
     "universe_count": 286,
     "received_count": 286,
-    "current": 221,
+    "current": 223,
     "stale": 0,
     "missing": 0,
-    "invalid": 65,
-    "current_ratio": 0.7727272727272727,
+    "invalid": 63,
+    "current_ratio": 0.7797202797202797,
     "min_current_ratio": 0.0034965034965034965,
-    "actionable_count": 221
+    "actionable_count": 223
   },
   "eligible_tickers": [
     "KLDVK.OL",
@@ -88,9 +88,11 @@
     "AIX.OL",
     "VOIM.OL",
     "LOKO.OL",
+    "STRO.OL",
     "AFISH.OL",
     "ABTEC.OL",
     "HDLY.OL",
+    "INDCT.OL",
     "HUDL.OL",
     "BCS.OL",
     "CAVEN.OL",
@@ -402,12 +404,6 @@
       "reason": "error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-17,2026-05-18,2026-06-19,2026-07-17,2026-08-20,2026-09-17,2026-10-16,2026-11-20,2026-12-18"
     },
     {
-      "ticker": "INDCT.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30"
-    },
-    {
       "ticker": "INIFY.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -612,12 +608,6 @@
       "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30"
     },
     {
-      "ticker": "STRO.OL",
-      "market_data_as_of": null,
-      "data_status": "invalid",
-      "reason": "error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30"
-    },
-    {
       "ticker": "SWON.OL",
       "market_data_as_of": null,
       "data_status": "invalid",
@@ -637,21 +627,21 @@
     }
   ],
   "observation_dates": {
-    "2026-12-30": 225
+    "2026-12-30": 227
   },
   "calendar_verified_through": 2027,
   "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
   "artifacts": {
-    "latest.csv": "13fe704883e171aeda14e2a8b1a12da29a82fdf33217de882f9c884d9ae65505",
-    "report_2026-12-31T005119Z.csv": "e20ac2bf2cfc39d2c7ccc149e926ae8af6ce421932668f7888179f80ffa05b9f",
-    "buy.csv": "4c423b4fb0d220c9d61f2ff6b102f151c2753654c6878d0e636e01901d00bc80",
-    "sell.csv": "03bec2a1c1d1d9538ea8b9765ce2d9e3a05c12d5d66cdde7c91d37b07d60f575",
-    "watch_buy.csv": "a350b5ed0e1e13dba06020428cf01cf3b327405e9f3426dd8af7db83ea8c3781",
-    "watch_sell.csv": "483715c13646e010a1a339c2520b058c2fdf6beba7ffe0689af6353dfeee5c9b",
-    "signals_only.csv": "b16da3703aea61dedfe09be026e47859aa9d8fad5cb9202d232ce0acf6a69a8e",
-    "summaries/daily_2026-12-30.md": "6550d350acb647d97d4c00fbc30fe659af0bcb902f957350e78b63f0604ed945",
-    "summaries/latest.md": "6550d350acb647d97d4c00fbc30fe659af0bcb902f957350e78b63f0604ed945",
-    "index.html": "02ae138d31a1c74b57def5a308ba7cf2a5c4f9ab1e49ebd1eee79f07d5b61eb4",
+    "latest.csv": "4b6faca4ef1a15dc04fad4061c67cca980d558e96e10897df9dcba20db4af674",
+    "report_2026-12-31T040217Z.csv": "870ebd0be22c5b55f0c2f3d376c4c9e8eaff9996ed696ec7318f3b28dc98a9b0",
+    "buy.csv": "45c18bc68c54f0f26269f04258ced2c740824a2d293a14e3e630d18e78431e21",
+    "sell.csv": "8a61b8ac3daee56307df0ab3f471d6427b30f2275b1ba75c7428614b3a030dba",
+    "watch_buy.csv": "494b6bef7c4a8cc793c8b78bdf65bb078913390970aac4afcba5044d4d25a9e4",
+    "watch_sell.csv": "47d1cfebe1d8d08e5493760649f7d2cdeee6cf0b6c416272cada3b2e30163ad2",
+    "signals_only.csv": "fa48e0570d5ae6f42c2eb148bf5b5739d2cac298f5a59371a690e5ac47e7ed56",
+    "summaries/daily_2026-12-30.md": "bd6b136778792d99a87755f49632fcdc364646db16421a80605cf1482c204290",
+    "summaries/latest.md": "bd6b136778792d99a87755f49632fcdc364646db16421a80605cf1482c204290",
+    "index.html": "111a5d2d75de71943d4fd8724c859eff1ed315b589043245cb0ba9477ced8a78",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "signal_counts": {
@@ -659,8 +649,8 @@
     "SELL": 18,
     "BUY-watch": 2,
     "SELL-watch": 37,
-    "NEUTRAL": 160,
-    "WITHHELD": 65
+    "NEUTRAL": 162,
+    "WITHHELD": 63
   },
   "source": "Yahoo Finance adjusted daily OHLC via yfinance"
 }

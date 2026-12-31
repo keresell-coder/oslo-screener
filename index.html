@@ -22,7 +22,7 @@
 <main>
   <h1>Oslo Screener</h1>
   <p>Daily technical research candidates from completed Oslo market sessions.</p>
-  <!-- snapshot_id=e18e7989317d4a5385b7d2b940740d3e -->
+  <!-- snapshot_id=baf16c9813414fd3ace422cbe6d004de -->
   <section id="health-panel" class="status" data-status="unavailable" aria-live="polite">
     <strong id="health-status">Not verified</strong>
     <p id="health-reason">Checking the published source health. Do not treat this snapshot as current until verification succeeds.</p>
@@ -30,10 +30,10 @@
   <dl>
     <dt>Latest usable market observation</dt><dd id="observation">2026-12-30</dd>
     <dt>Expected completed session at generation</dt><dd id="expected-session">2026-12-30</dd>
-    <dt>Snapshot generated</dt><dd>2026-12-31T00:51:19Z</dd>
-    <dt>Coverage at publication</dt><dd id="coverage">221 / 286 current · 0 stale · 0 missing · 65 invalid</dd>
+    <dt>Snapshot generated</dt><dd>2026-12-31T04:02:17Z</dd>
+    <dt>Coverage at publication</dt><dd id="coverage">223 / 286 current · 0 stale · 0 missing · 63 invalid</dd>
     <dt>Validity deadline</dt><dd id="valid-until">2027-01-04T16:45:00+01:00</dd>
-    <dt>Snapshot ID</dt><dd>e18e7989317d4a5385b7d2b940740d3e</dd>
+    <dt>Snapshot ID</dt><dd>baf16c9813414fd3ace422cbe6d004de</dd>
   </dl>
   
   <p class="status" id="coverage-policy">The overall percentage requirement is temporarily suspended. Only stocks passing the individual data checks can produce signals.</p>
@@ -44,7 +44,7 @@
     <li><a href="health.json">Inspect observation dates, excluded rows and file checksums</a></li>
   </ul>
   <section aria-labelledby="excluded-heading">
-    <h2 id="excluded-heading">Stocks without required data (65)</h2>
+    <h2 id="excluded-heading">Stocks without required data (63)</h2>
     <p>These stocks are excluded from signal lists. Missing data does not establish delisting.</p>
     
     <div class="table-scroll"><table>
@@ -101,8 +101,6 @@
       <tr><td>HPUR.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30</td></tr>
       
       <tr><td>HSHP.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-17,2026-05-18,2026-06-19,2026-07-17,2026-08-20,2026-09-17,2026-10-16,2026-11-20,2026-12-18</td></tr>
-      
-      <tr><td>INDCT.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30</td></tr>
       
       <tr><td>INIFY.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30</td></tr>
       
@@ -172,8 +170,6 @@
       
       <tr><td>SNM.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30</td></tr>
       
-      <tr><td>STRO.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30</td></tr>
-      
       <tr><td>SWON.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-27</td></tr>
       
       <tr><td>VISTN.OL</td><td>invalid</td><td>Unavailable</td><td>error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30</td></tr>
@@ -189,7 +185,7 @@
 <script>
 (() => {
   "use strict";
-  const snapshotId = "e18e7989317d4a5385b7d2b940740d3e";
+  const snapshotId = "baf16c9813414fd3ace422cbe6d004de";
   const schema = "oslo_screener.health.v1";
   const byId = (id) => document.getElementById(id);
   const labels = {current: "Source checks passed", degraded: "Limited coverage", blocked: "Checks blocked", unavailable: "Not verified"};

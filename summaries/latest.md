@@ -2,18 +2,18 @@
 
 Research-only rebound setups. SELL denotes an existing-holder reduction/exit review, never a short instruction. Fixed stop distances and position percentages are legacy heuristics, not executable stops, recommended allocations or loss budgets. Separate KE activity/capacity evidence follows each list. Execution suitability remains unverified; no new liquidity cutoff is introduced.
 
-<!-- snapshot_id=e18e7989317d4a5385b7d2b940740d3e -->
+<!-- snapshot_id=baf16c9813414fd3ace422cbe6d004de -->
 
 **Forventet avsluttet handelssesjon:** 30.12.2026
 
-**Datastatus:** DEGRADED · 221/286 aktuelle rader
+**Datastatus:** DEGRADED · 223/286 aktuelle rader
 
-**Generert:** 2026-12-31T00:51:19Z · snapshot e18e7989317d4a5385b7d2b940740d3e
+**Generert:** 2026-12-31T04:02:17Z · snapshot baf16c9813414fd3ace422cbe6d004de
 
 
 **Samlet prosentkrav er midlertidig suspendert. Bare aksjer med aktuelle, gyldige data kan gi signaler.**
 
-**Utelatte aksjer:** 65. Full liste med årsaker står nedenfor.
+**Utelatte aksjer:** 63. Full liste med årsaker står nedenfor.
 
 **Telling:** BUY 4 | SELL 18 | BUY-watch 2 | SELL-watch 37
 
@@ -232,7 +232,7 @@ ENDUR.OL kvalifiserte via gatekeeper (RSI≥65 & ned-dag). ADX≥25 (🟢).
 
 **WWI.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-10-06 to 2026-12-30, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 12,568,318; NOK 100k / 500k orders = 0.80% / 3.98% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
-**WWIB.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-10-06 to 2026-12-30, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 8,017,846; NOK 100k / 500k orders = 1.25% / 6.24% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
+**WWIB.OL**: KE suitability: Daily activity: vendor reports positive volume on 60/60 expected open sessions (window 2026-10-06 to 2026-12-30, Yahoo Finance). 20-session median unadjusted-close × volume proxy NOK 8,075,059; NOK 100k / 500k orders = 1.24% / 6.19% of proxy. Execution suitability unverified; not exchange-confirmed turnover, depth or guaranteed fills. No safe participation cutoff assumed.
 
 
 ## Aksjer uten nødvendige data
@@ -267,7 +267,6 @@ Disse aksjene er ikke med i signallistene. Manglende data betyr ikke at en aksje
 | HERMA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30 |
 | HPUR.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30 |
 | HSHP.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-17,2026-05-18,2026-06-19,2026-07-17,2026-08-20,2026-09-17,2026-10-16,2026-11-20,2026-12-18 |
-| INDCT.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30 |
 | INIFY.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30 |
 | ITERA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30 |
 | IWS.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-04-30 |
@@ -302,7 +301,6 @@ Disse aksjene er ikke med i signallistene. Manglende data betyr ikke at en aksje
 | SCANA.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30 |
 | SNI.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-04-21,2026-11-24 |
 | SNM.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30 |
-| STRO.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30 |
 | SWON.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-05-27 |
 | VISTN.OL | invalid | — | error: HistoryUnavailable: incomplete_historical_ohlc:2026-12-30 |
 | WAWI.OL | invalid | — | error: HistoryUnavailable: inconsistent_dividend_adjustment:2026-08-26 |
